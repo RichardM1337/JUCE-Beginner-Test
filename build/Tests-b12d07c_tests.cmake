@@ -1,5 +1,0 @@
-add_test( [==[one is equal to one]==] /home/richard/Git/JUCE-Beginner-Test/build/Tests [==[one is equal to one]==]  )
-set_tests_properties( [==[one is equal to one]==] PROPERTIES WORKING_DIRECTORY /home/richard/Git/JUCE-Beginner-Test/build SKIP_RETURN_CODE 4)
-add_test( [==[Plugin instance]==] /home/richard/Git/JUCE-Beginner-Test/build/Tests [==[Plugin instance]==]  )
-set_tests_properties( [==[Plugin instance]==] PROPERTIES WORKING_DIRECTORY /home/richard/Git/JUCE-Beginner-Test/build SKIP_RETURN_CODE 4)
-set( Tests_TESTS [==[one is equal to one]==] [==[Plugin instance]==])
