@@ -5,7 +5,7 @@ list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
 include (PamplejuceVersion)
 
 # Modern concise way to add dependencies to your project
-include (CPM)
+include (CPM) # see Signalsmith inclusion at the end of this txt
 
 # Configures universal binaries and decides which version of macOS to support
 include(PamplejuceMacOS)
@@ -170,3 +170,22 @@ include(Benchmarks)
 
 # Output some config for CI (like our PRODUCT_NAME)
 include(GitHubENV)
+
+
+CPMAddPackage(  # required signalsmith dependency
+  NAME signalsmith-linear
+  GITHUB_REPOSITORY Signalsmith-Audio/linear
+  GIT_TAG main
+  DOWNLOAD_ONLY YES
+)
+CPMAddPackage( # actual stretch algorithm
+  NAME signalsmith-stretch
+  GITHUB_REPOSITORY Signalsmith-Audio/signalsmith-stretch
+  GIT_TAG main
+  DOWNLOAD_ONLY YES
+)
+
+target_include_directories(SharedCode INTERFACE
+    "${signalsmith-stretch_SOURCE_DIR}"
+    "${signalsmith-linear_SOURCE_DIR}"
+)

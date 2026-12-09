@@ -1,0 +1,40 @@
+name: Build macOS Plugins (AU / VST3 / CLAP)
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build-macos:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive # git submodules
+
+      - name: Configure CMake (Xcode)
+        run: >
+          cmake -B build -G Xcode
+
+      - name: Build Release Targets
+        run: cmake --build build --parallel
+
+      - name: Package Builds
+        run: |
+          mkdir -p artifacts
+          find build/*_artefacts/Release -maxdepth 2 \( -name "*.component" -o -name "*.vst3" -o -name "*.clap" \) -exec cp -R {} artifacts/ \;
+
+      - name: Upload macOS Plugins
+        uses: actions/upload-artifact@v4
+        with:
+          name: macos-plugins
+          path: artifacts/
+          if-no-files-found: error
+
+          # AI was used in the assistance of writing this workflow.
+          # I recently learned that Apple's AU plugins are completely proprietary. I cannot build it if I am not running MacOS or a MacOS VM.
+          # The workaround for this is having Github use its cloud MacOS and XCode generator to build it.

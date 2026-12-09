@@ -3,3 +3,6 @@ For the project, I used artificial intelligence for the following procedures:
 - UI elements, such as PluginEditor::Paint or in the buttons in PluginEditor's constructor
 - explanation of tools that I needed on top of the blurbs given by Zed code editor
 - mathematical explanations of audio engineering, including the formula of pitch range (2^(r/12))
+- troubleshooting and brainstorming implementation of certain things
+    - for example, deducing how to preserve speed when changing pitch from a beginner perspective
+    - implementing signalsmith
