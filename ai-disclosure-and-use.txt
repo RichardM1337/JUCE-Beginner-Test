@@ -6,3 +6,4 @@ For the project, I used artificial intelligence for the following procedures:
 - troubleshooting and brainstorming implementation of certain things
     - for example, deducing how to preserve speed when changing pitch from a beginner perspective
     - implementing signalsmith
+- github workflow for mac workaround

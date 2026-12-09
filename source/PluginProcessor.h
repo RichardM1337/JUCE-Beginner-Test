@@ -1,5 +1,6 @@
 #pragma once
 
+#include "juce_audio_basics/juce_audio_basics.h"
 #include "juce_core/juce_core.h"
 #include <juce_audio_processors/juce_audio_processors.h>
 
@@ -38,7 +39,7 @@ public:
 
     void getStateInformation (juce::MemoryBlock& destData) override;
     void setStateInformation (const void* data, int sizeInBytes) override;
-
+    juce::MidiKeyboardState keyboardState; // used with KeyboardComponent for keyboard and UI use
 private:
     class Voice
     { // a voice is how the library refers to one thing making noise

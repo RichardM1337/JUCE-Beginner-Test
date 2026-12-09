@@ -130,12 +130,11 @@ bool PluginProcessor::isBusesLayoutSupported (const BusesLayout& layouts) const
 void PluginProcessor::processBlock (juce::AudioBuffer<float>& buffer,
     juce::MidiBuffer& midiMessages) // an audiobuffer is a container of samples made of floats. a midi buffer is the same thing but for midi evnets
 {
-    juce::ignoreUnused (midiMessages);
-
     juce::ScopedNoDenormals noDenormals;
     auto totalNumInputChannels = getTotalNumInputChannels();
     auto totalNumOutputChannels = getTotalNumOutputChannels();
     buffer.clear(); // clears all samples and refreshes
+    keyboardState.processNextMidiBuffer (midiMessages, 0, buffer.getNumSamples(), true); // allows for midi messages to recognize alternative input
     const juce::ScopedLock lock (sampleLock); // a sample lock prevents code from 'jamming' for both the GUI and audio handling
     if (sampleBuffer.getNumSamples() == 0)
         return; // if no samples, don't do anything and stop the process from continously working
@@ -144,7 +143,7 @@ void PluginProcessor::processBlock (juce::AudioBuffer<float>& buffer,
         juce::MidiMessage message = metadata.getMessage(); // takes message from metadata
         if (message.isNoteOn())
         {
-            std::size_t voiceIndex = 0; // to silence zed errors -- size_t is a C++ data type used for sizes of objects, in this case vectors
+            std::size_t voiceIndex = voices.size(); // to silence zed errors -- size_t is a C++ data type used for sizes of objects, in this case vectors
             int note = message.getNoteNumber(); // get note number, can also return name and hz
             float velocity = message.getFloatVelocity(); // between 0.0 & 1.0
             for (std::size_t i = 0; i < (voices.size()); i++)
@@ -258,7 +257,6 @@ bool PluginProcessor::loadSample (const juce::File& file)
     int numberOfSamples = reader->lengthInSamples;
     juce::AudioBuffer<float> newBuffer (numberOfChannels, numberOfSamples);
     reader->read (&newBuffer, 0, numberOfSamples, 0, true, true); // AudioBuffer<float>, buffer int startSampleInDestBuffer, int numSamples, int64 readerStartSample (aka long long), bool useReaderLeftChan, bool useReaderRightChan
-    double sampleRate = reader->sampleRate;
     delete reader;
     juce::ScopedLock lock (sampleLock);
     sampleName = file.getFileName();

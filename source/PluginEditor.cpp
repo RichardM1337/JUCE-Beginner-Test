@@ -24,11 +24,11 @@ PluginEditor::PluginEditor (PluginProcessor& p)
 
     // Make sure that before the constructor has finished, you've set the
     // editor's size to whatever you need it to be.
-    setSize (400, 220);
     addAndMakeVisible (loadButton);
     addAndMakeVisible (sampleLabel);
-    loadButton.setBounds (100, 70, 200, 40);
-    sampleLabel.setBounds (50, 120, 300, 30);
+    addAndMakeVisible (keyboardComponent); // all of these passed by reference as children
+    keyboardComponent.setKeyPressBaseOctave (4); // Changes the base note above which key-press-triggered notes are played. A key = Middle C
+    setWantsKeyboardFocus (true);
     sampleLabel.setText (processorRef.getSampleName(), juce::dontSendNotification);
     sampleLabel.setJustificationType (juce::Justification::centred); // center element
     loadButton.onClick = [this]() { // docs make use of a "lambda function" aka a function that uses variables from the surrouding scope (in this case, this)
@@ -43,6 +43,7 @@ PluginEditor::PluginEditor (PluginProcessor& p)
             delete chooser;
         });
     };
+    setSize (400, 220); // must be at the end so taht all components are loaded before PluginEditor::resized is called
 }
 PluginEditor::~PluginEditor()
 {
@@ -65,5 +66,9 @@ void PluginEditor::resized()
     // layout the positions of your child components here
     auto area = getLocalBounds();
     area.removeFromBottom (50);
+    loadButton.setBounds (100, 70, 200, 40);
+    sampleLabel.setBounds (50, 120, 300, 30);
     inspectButton.setBounds (getLocalBounds().withSizeKeepingCentre (100, 50));
+    inspectButton.setBounds (area.withSizeKeepingCentre (100, 50)); // relative to top left of window
+    keyboardComponent.setBounds (area.removeFromBottom (80)); // away from bottom
 }
