@@ -1,9 +1,13 @@
 #include "PluginEditor.h"
+#include "PluginProcessor.h"
+#include "juce_events/juce_events.h"
+#include "juce_gui_basics/juce_gui_basics.h"
+#include "juce_gui_extra/juce_gui_extra.h"
 
 PluginEditor::PluginEditor (PluginProcessor& p)
     : AudioProcessorEditor (&p), processorRef (p)
 {
-    juce::ignoreUnused (processorRef);
+    // processorRef is a permanent reference to the processor that is built into JUCE
 
     addAndMakeVisible (inspectButton);
 
@@ -20,9 +24,26 @@ PluginEditor::PluginEditor (PluginProcessor& p)
 
     // Make sure that before the constructor has finished, you've set the
     // editor's size to whatever you need it to be.
-    setSize (400, 300);
+    setSize (400, 220);
+    addAndMakeVisible (loadButton);
+    addAndMakeVisible (sampleLabel);
+    loadButton.setBounds (100, 70, 200, 40);
+    sampleLabel.setBounds (50, 120, 300, 30);
+    sampleLabel.setText (processorRef.getSampleName(), juce::dontSendNotification);
+    sampleLabel.setJustificationType (juce::Justification::centred); // center element
+    loadButton.onClick = [this]() { // docs make use of a "lambda function" aka a function that uses variables from the surrouding scope (in this case, this)
+        juce::FileChooser* chooser = new juce::FileChooser ("LOAD WAV", juce::File {}, "*", false);
+        chooser->launchAsync (juce::FileBrowserComponent::openMode | juce::FileBrowserComponent::canSelectFiles, [this, chooser] (const juce::FileChooser& fileChooser) { // this makes use of another lambda function to bring in the processor and the chooser to get the file
+            juce::File file = fileChooser.getResult();
+            if (file.existsAsFile())
+            {
+                processorRef.loadSample (file);
+                sampleLabel.setText (processorRef.getSampleName(), juce::dontSendNotification);
+            }
+            delete chooser;
+        });
+    };
 }
-
 PluginEditor::~PluginEditor()
 {
 }
@@ -43,6 +64,6 @@ void PluginEditor::resized()
 {
     // layout the positions of your child components here
     auto area = getLocalBounds();
-    area.removeFromBottom(50);
-    inspectButton.setBounds (getLocalBounds().withSizeKeepingCentre(100, 50));
+    area.removeFromBottom (50);
+    inspectButton.setBounds (getLocalBounds().withSizeKeepingCentre (100, 50));
 }

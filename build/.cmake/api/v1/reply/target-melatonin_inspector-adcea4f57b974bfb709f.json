@@ -1,0 +1,565 @@
+{
+	"abstract" : true,
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"_juce_add_interface_library",
+			"juce_add_module",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"JUCE/extras/Build/CMake/JUCEModuleSupport.cmake",
+			"modules/melatonin_inspector/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 63,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 505,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 98,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 659,
+				"parent" : 1
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "melatonin_inspector::@706abfad2a17f54cc62a",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "juce_gui_basics::@fa2799be4f27ec528a31"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "juce_gui_extra::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/modules"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "juce_gui_basics::@fa2799be4f27ec528a31"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "juce_gui_extra::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "modules/melatonin_inspector/melatonin_inspector.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/.clang-format",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "modules/melatonin_inspector/.git",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "modules/melatonin_inspector/.gitattributes",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "modules/melatonin_inspector/.github/FUNDING.yml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "modules/melatonin_inspector/.github/workflows/ci.yml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "modules/melatonin_inspector/.gitignore",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/Clear.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/Eyedropper-off.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/Eyedropper-on.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/Logo.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/Search.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/dogfood-off.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/dogfood-on.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/enabled-off.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/enabled-on.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/expand-off.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/expand-on.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/lock-off.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/lock-on.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/move-off.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/move-on.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/previous.svg",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/speedometer-off.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/speedometer-on.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/tab-off.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/tab-on.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/timing-off.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/timing-on.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/undo-on.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/Assets/undo.png",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "modules/melatonin_inspector/CMakeLists.txt",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "modules/melatonin_inspector/LICENSE",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData1.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData10.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData11.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData12.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData13.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData14.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData15.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData16.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData17.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData18.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData19.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData2.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData20.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData21.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData22.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData23.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData3.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData4.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData5.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData6.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData7.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData8.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/BinaryData9.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/LatestCompiledAssets/InspectorBinaryData.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/README.md",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "modules/melatonin_inspector/copy_cmake_assets.rb",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/component_model.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/accesibility.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/box_model.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/collapsable_panel.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/color_picker.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/colour_property_component.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/component_tree_view_item.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/fps_meter.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/inspector_image_button.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/overlay.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/preview.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/properties.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/tree_component.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/components/undo_manager_inspector.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/helpers/colors.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/helpers/colour_ids.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/helpers/component_helpers.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/helpers/inspector_settings.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/helpers/misc.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/helpers/overlay_mouse_listener.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/helpers/timing.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/inspector_component.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin/lookandfeel.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/melatonin_inspector.h",
+			"sourceGroupIndex" : 3
+		},
+		{
+			"path" : "modules/melatonin_inspector/tests/member_disabled.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/tests/member_enabled.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/tests/unique_ptr_disabled.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/tests/unique_ptr_enabled.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "modules/melatonin_inspector/update_juce_colours.rb",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"name" : "melatonin_inspector",
+	"paths" : 
+	{
+		"build" : "modules/melatonin_inspector",
+		"source" : "modules/melatonin_inspector"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				83,
+				84,
+				85,
+				86
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				22,
+				31,
+				32,
+				57,
+				58,
+				87
+			],
+			"name" : "",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30
+			],
+			"name" : "Resources",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				56,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82
+			],
+			"name" : "Header Files",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

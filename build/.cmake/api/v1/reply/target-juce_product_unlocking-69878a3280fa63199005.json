@@ -1,0 +1,192 @@
+{
+	"abstract" : true,
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"_juce_add_interface_library",
+			"juce_add_module",
+			"juce_add_modules",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"JUCE/extras/Build/CMake/JUCEModuleSupport.cmake",
+			"JUCE/modules/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 33,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 686,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 505,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 98,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 659,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "juce_product_unlocking::@fa2799be4f27ec528a31",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "juce_cryptography::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "juce_cryptography::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/juce_product_unlocking.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/in_app_purchases/juce_InAppPurchases.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/in_app_purchases/juce_InAppPurchases.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/juce_product_unlocking.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/juce_product_unlocking.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/marketplace/juce_KeyFileGeneration.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/marketplace/juce_OnlineUnlockForm.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/marketplace/juce_OnlineUnlockForm.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/marketplace/juce_OnlineUnlockStatus.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/marketplace/juce_OnlineUnlockStatus.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/marketplace/juce_TracktionMarketplaceStatus.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/marketplace/juce_TracktionMarketplaceStatus.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/native/java/app/com/rmsl/juce/JuceBillingClient.java",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/native/juce_InAppPurchases_android.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_product_unlocking/native/juce_InAppPurchases_ios.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"name" : "juce_product_unlocking",
+	"paths" : 
+	{
+		"build" : "JUCE/modules",
+		"source" : "JUCE/modules"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0,
+				1,
+				4,
+				6,
+				8,
+				10,
+				13,
+				14
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				2,
+				3,
+				5,
+				7,
+				9,
+				11
+			],
+			"name" : "Header Files",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				12
+			],
+			"name" : "",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

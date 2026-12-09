@@ -1,0 +1,645 @@
+{
+	"abstract" : true,
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"_juce_add_interface_library",
+			"juce_add_module",
+			"juce_add_modules",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"JUCE/extras/Build/CMake/JUCEModuleSupport.cmake",
+			"JUCE/modules/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 33,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 686,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 505,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 98,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 659,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "juce_audio_basics::@fa2799be4f27ec528a31",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "juce_core::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "juce_core::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "JUCE/modules/juce_audio_basics/juce_audio_basics.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/audio_play_head/juce_AudioPlayHead.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/audio_play_head/juce_AudioPlayHead.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/buffers/juce_AudioChannelSet.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/buffers/juce_AudioChannelSet.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/buffers/juce_AudioDataConverters.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/buffers/juce_AudioDataConverters.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/buffers/juce_AudioProcessLoadMeasurer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/buffers/juce_AudioProcessLoadMeasurer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/buffers/juce_AudioSampleBuffer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/buffers/juce_FloatVectorOperations.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/buffers/juce_FloatVectorOperations.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/juce_audio_basics.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/juce_audio_basics.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiBuffer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiBuffer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiDataConcatenator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiFile.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiFile.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiKeyboardState.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiKeyboardState.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiMessage.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiMessage.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiMessageSequence.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiMessageSequence.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiRPN.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/juce_MidiRPN.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMP.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPBytesOnGroup.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPConversion.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPConverters.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPDeviceInfo.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPDispatcher.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPFactory.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPIterator.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPIterator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPMidi1ToBytestreamTranslator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPMidi1ToMidi2DefaultTranslator.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPMidi1ToMidi2DefaultTranslator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPProtocols.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPReceiver.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPSysEx7.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPSysEx7.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPUtils.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPUtils.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPView.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPView.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMP_test.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPacket.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/midi/ump/juce_UMPackets.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPEInstrument.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPEInstrument.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPEMessages.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPEMessages.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPENote.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPENote.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPESynthesiser.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPESynthesiser.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPESynthesiserBase.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPESynthesiserBase.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPESynthesiserVoice.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPESynthesiserVoice.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPEUtils.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPEUtils.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPEValue.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPEValue.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPEZoneLayout.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/mpe/juce_MPEZoneLayout.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/native/juce_AudioWorkgroup_mac.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/native/juce_CoreAudioLayouts_mac.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/native/juce_CoreAudioTimeConversions_mac.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_AudioSource.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_BufferingAudioSource.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_BufferingAudioSource.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_ChannelRemappingAudioSource.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_ChannelRemappingAudioSource.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_IIRFilterAudioSource.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_IIRFilterAudioSource.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_MemoryAudioSource.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_MemoryAudioSource.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_MixerAudioSource.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_MixerAudioSource.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_PositionableAudioSource.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_PositionableAudioSource.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_ResamplingAudioSource.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_ResamplingAudioSource.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_ReverbAudioSource.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_ReverbAudioSource.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_ToneGeneratorAudioSource.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/sources/juce_ToneGeneratorAudioSource.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/synthesisers/juce_Synthesiser.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/synthesisers/juce_Synthesiser.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_ADSR.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_ADSR_test.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_AudioWorkgroup.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_AudioWorkgroup.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_Decibels.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_GenericInterpolator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_IIRFilter.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_IIRFilter.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_Interpolators.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_Interpolators.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_LagrangeInterpolator.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_Reverb.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_SmoothedValue.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_SmoothedValue.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_basics/utilities/juce_WindowedSincInterpolator.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"name" : "juce_audio_basics",
+	"paths" : 
+	{
+		"build" : "JUCE/modules",
+		"source" : "JUCE/modules"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0,
+				1,
+				3,
+				5,
+				7,
+				10,
+				13,
+				14,
+				17,
+				19,
+				21,
+				23,
+				25,
+				34,
+				37,
+				41,
+				43,
+				45,
+				47,
+				50,
+				52,
+				54,
+				56,
+				58,
+				60,
+				62,
+				64,
+				66,
+				72,
+				74,
+				76,
+				78,
+				80,
+				82,
+				84,
+				86,
+				88,
+				90,
+				93,
+				94,
+				98,
+				100,
+				102,
+				104,
+				106
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				2,
+				4,
+				6,
+				8,
+				9,
+				11,
+				12,
+				15,
+				16,
+				18,
+				20,
+				22,
+				24,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				35,
+				36,
+				38,
+				39,
+				40,
+				42,
+				44,
+				46,
+				48,
+				49,
+				51,
+				53,
+				55,
+				57,
+				59,
+				61,
+				63,
+				65,
+				67,
+				68,
+				69,
+				70,
+				71,
+				73,
+				75,
+				77,
+				79,
+				81,
+				83,
+				85,
+				87,
+				89,
+				91,
+				92,
+				95,
+				96,
+				97,
+				99,
+				101,
+				103,
+				105
+			],
+			"name" : "Header Files",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

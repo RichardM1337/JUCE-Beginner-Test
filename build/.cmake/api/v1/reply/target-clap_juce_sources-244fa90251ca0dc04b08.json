@@ -1,0 +1,65 @@
+{
+	"abstract" : true,
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library"
+		],
+		"files" : 
+		[
+			"modules/clap-juce-extensions/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 65,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "clap_juce_sources::@483b8eb85110fb04b3a0",
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/modules/clap-juce-extensions/include"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "modules/clap-juce-extensions/src/wrapper/clap-juce-wrapper.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"name" : "clap_juce_sources",
+	"paths" : 
+	{
+		"build" : "modules/clap-juce-extensions",
+		"source" : "modules/clap-juce-extensions"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

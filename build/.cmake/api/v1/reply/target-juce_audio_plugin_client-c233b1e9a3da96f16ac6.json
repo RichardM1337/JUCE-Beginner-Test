@@ -1,0 +1,1307 @@
+{
+	"abstract" : true,
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"_juce_add_interface_library",
+			"juce_add_module",
+			"juce_add_modules",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"JUCE/extras/Build/CMake/JUCEModuleSupport.cmake",
+			"JUCE/modules/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 33,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 686,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 505,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 98,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 659,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "juce_audio_plugin_client::@fa2799be4f27ec528a31",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "juce_audio_processors::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "juce_audio_processors::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Assert.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Atomic.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CArrayDataBuffer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CAtomicQueue.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CAutoreleasePool.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CBinaryDisplayDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CBinaryTaperDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CChunkDataParser.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CDecibelDisplayDelegateDecorator.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CEffectDirectData.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CEffectGUI.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CEffectParameters.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CHostProcessor.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CHostServices.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CLinearTaperDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CLogTaperDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CMutex.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CNumberDisplayDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CPacketDispatcher.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CParameter.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CParameterManager.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CPercentDisplayDelegateDecorator.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CPieceWiseLinearTaperDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CRangeTaperDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CSessionDocumentClient.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CStateDisplayDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CStateTaperDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CString.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CStringDataBuffer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CStringDisplayDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CTaskAgent.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CUnitDisplayDelegateDecorator.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CUnitPrefixDisplayDelegateDecorator.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Callbacks.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_CommonConversions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_EndianSwap.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Enums.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_EnvironmentUtilities.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Errors.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Exception.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Exports.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_GUITypes.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFAutomationDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFCollection.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFComponentDescriptor.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFController.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFDataBuffer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFDescriptionHost.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFEffectDescriptor.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFEffectDirectData.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFEffectGUI.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFEffectParameters.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFFeatureInfo.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFHostProcessor.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFHostProcessorDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFHostServices.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFPageTable.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFPageTableController.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFPrivateDataAccess.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFPropertyMap.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFSessionDocument.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFSessionDocumentClient.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFTask.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFTaskAgent.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFTransport.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFTransportControl.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IACFViewContainer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IAutomationDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_ICollection.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IComponentDescriptor.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IContainer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IController.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IDataBuffer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IDataBufferWrapper.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IDescriptionHost.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IDisplayDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IDisplayDelegateDecorator.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IDma.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IEffectDescriptor.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IEffectDirectData.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IEffectGUI.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IEffectParameters.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IFeatureInfo.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IHostProcessor.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IHostProcessorDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IHostServices.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IMIDINode.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IPageTable.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IParameter.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IPointerQueue.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IPrivateDataAccess.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IPropertyMap.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_ISessionDocument.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_ISessionDocumentClient.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IString.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_ITaperDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_ITask.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_ITaskAgent.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_ITransport.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_IViewContainer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Init.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_MIDIUtilities.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_PageTableUtilities.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_PopStructAlignment.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_PostStructAlignmentHelper.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_PreStructAlignmentHelper.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Properties.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Push2ByteStructAlignment.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Push4ByteStructAlignment.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Push8ByteStructAlignment.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_SessionDocumentTypes.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_SliderConversions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_StringUtilities.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_StringUtilities.hpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_TransportTypes.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_UIDs.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_UtilsNative.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VAutomationDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VCollection.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VComponentDescriptor.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VController.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VDataBufferWrapper.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VDescriptionHost.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VEffectDescriptor.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VFeatureInfo.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VHostProcessorDelegate.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VHostServices.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VPageTable.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VPrivateDataAccess.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VPropertyMap.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VSessionDocument.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VTask.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VTransport.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_VViewContainer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/AAX_Version.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/ACFPtr.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/CACFClassFactory.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/CACFClassFactory.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/CACFUnknown.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/ConstACFPtr.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/acfassert.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/acfbaseapi.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/acfbasetypes.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/acfcheckm.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/acfextras.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/acfresult.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/acfuids.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/acfunknown.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/defineacfuid.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Interfaces/ACF/initacfuid.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/LICENSE.txt",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CACFUnknown.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CAutoreleasePool.Win.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CChunkDataParser.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CEffectDirectData.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CEffectGUI.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CEffectParameters.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CHostProcessor.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CHostServices.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CMutex.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CPacketDispatcher.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CParameter.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CParameterManager.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CString.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CUIDs.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_CommonConversions.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_IEffectDirectData.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_IEffectGUI.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_IEffectParameters.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_IHostProcessor.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_Init.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_Properties.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_SliderConversions.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VAutomationDelegate.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VCollection.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VComponentDescriptor.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VController.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VDescriptionHost.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VEffectDescriptor.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VFeatureInfo.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VHostProcessorDelegate.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VHostServices.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VPageTable.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VPrivateDataAccess.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VPropertyMap.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VTransport.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Libs/AAXLibrary/source/AAX_VViewContainer.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Utilities/CreatePackage.bat",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/SDK/Utilities/PlugIn.ico",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AAX/juce_AAX_Modifier_Injector.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUBase.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUBase.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUBuffer.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUBuffer.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUBufferAllocator.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUEffectBase.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUEffectBase.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUInputElement.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUInputElement.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUMIDIBase.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUMIDIBase.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUMIDIEffectBase.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUMIDIEffectBase.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUMIDIUtility.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUOutputElement.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUOutputElement.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUPlugInDispatch.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUPlugInDispatch.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUScopeElement.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUScopeElement.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUSilentTimeout.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AUUtility.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/AudioUnitSDK.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/ComponentBase.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/ComponentBase.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/JUCE CHANGES.txt",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/LICENSE.txt",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/MusicDeviceBase.cpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/AU/AudioUnitSDK/MusicDeviceBase.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/Standalone/juce_StandaloneFilterWindow.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/Unity/juce_UnityPluginInterface.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/VST3/juce_VST3ModuleInfo.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/detail/juce_CheckSettingMacros.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/detail/juce_CreatePluginFilter.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/detail/juce_IncludeModuleHeaders.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/detail/juce_IncludeSystemHeaders.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/detail/juce_LinuxMessageThread.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/detail/juce_PluginUtilities.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/detail/juce_VSTWindowUtilities.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"name" : "juce_audio_plugin_client",
+	"paths" : 
+	{
+		"build" : "JUCE/modules",
+		"source" : "JUCE/modules"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107,
+				108,
+				109,
+				110,
+				111,
+				112,
+				113,
+				114,
+				115,
+				116,
+				117,
+				118,
+				119,
+				120,
+				121,
+				122,
+				123,
+				124,
+				125,
+				126,
+				127,
+				128,
+				129,
+				130,
+				131,
+				132,
+				133,
+				134,
+				135,
+				136,
+				138,
+				139,
+				140,
+				141,
+				142,
+				143,
+				144,
+				145,
+				146,
+				147,
+				148,
+				149,
+				150,
+				190,
+				192,
+				194,
+				197,
+				199,
+				201,
+				203,
+				204,
+				206,
+				208,
+				210,
+				211,
+				212,
+				213,
+				215,
+				219,
+				220,
+				221,
+				222,
+				223,
+				224,
+				225,
+				226,
+				227,
+				228,
+				229,
+				230
+			],
+			"name" : "Header Files",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				41,
+				137,
+				152,
+				153,
+				154,
+				155,
+				156,
+				157,
+				158,
+				159,
+				160,
+				161,
+				162,
+				163,
+				164,
+				165,
+				166,
+				167,
+				168,
+				169,
+				170,
+				171,
+				172,
+				173,
+				174,
+				175,
+				176,
+				177,
+				178,
+				179,
+				180,
+				181,
+				182,
+				183,
+				184,
+				185,
+				186,
+				187,
+				188,
+				191,
+				193,
+				195,
+				196,
+				198,
+				200,
+				202,
+				205,
+				207,
+				209,
+				214,
+				218,
+				231,
+				232,
+				233,
+				234,
+				235,
+				236,
+				237
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				151,
+				189,
+				216,
+				217
+			],
+			"name" : "",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

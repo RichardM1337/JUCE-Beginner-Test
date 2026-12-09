@@ -1,0 +1,316 @@
+{
+	"abstract" : true,
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"_juce_add_interface_library",
+			"juce_add_module",
+			"juce_add_modules",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"JUCE/extras/Build/CMake/JUCEModuleSupport.cmake",
+			"JUCE/modules/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 33,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 686,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 505,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 98,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 659,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "juce_audio_utils::@fa2799be4f27ec528a31",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "juce_audio_processors::@fa2799be4f27ec528a31"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "juce_audio_formats::@fa2799be4f27ec528a31"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "juce_audio_devices::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "juce_audio_processors::@fa2799be4f27ec528a31"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "juce_audio_formats::@fa2799be4f27ec528a31"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "juce_audio_devices::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "JUCE/modules/juce_audio_utils/juce_audio_utils.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/audio_cd/juce_AudioCDBurner.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/audio_cd/juce_AudioCDReader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/audio_cd/juce_AudioCDReader.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_AudioAppComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_AudioAppComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_AudioDeviceSelectorComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_AudioDeviceSelectorComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_AudioThumbnail.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_AudioThumbnail.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_AudioThumbnailBase.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_AudioThumbnailCache.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_AudioThumbnailCache.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_AudioVisualiserComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_AudioVisualiserComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_BluetoothMidiDevicePairingDialogue.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_KeyboardComponentBase.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_KeyboardComponentBase.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_MPEKeyboardComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_MPEKeyboardComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_MidiKeyboardComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/gui/juce_MidiKeyboardComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/juce_audio_utils.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/juce_audio_utils.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/native/juce_AudioCDBurner_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/native/juce_AudioCDBurner_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/native/juce_AudioCDReader_linux.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/native/juce_AudioCDReader_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/native/juce_AudioCDReader_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/native/juce_BluetoothMidiDevicePairingDialogue_android.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/native/juce_BluetoothMidiDevicePairingDialogue_ios.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/native/juce_BluetoothMidiDevicePairingDialogue_linux.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/native/juce_BluetoothMidiDevicePairingDialogue_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/native/juce_BluetoothMidiDevicePairingDialogue_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/players/juce_AudioProcessorPlayer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/players/juce_AudioProcessorPlayer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/players/juce_SoundPlayer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_audio_utils/players/juce_SoundPlayer.h",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"name" : "juce_audio_utils",
+	"paths" : 
+	{
+		"build" : "JUCE/modules",
+		"source" : "JUCE/modules"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0,
+				2,
+				4,
+				6,
+				8,
+				11,
+				13,
+				16,
+				18,
+				20,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				36
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				1,
+				3,
+				5,
+				7,
+				9,
+				10,
+				12,
+				14,
+				15,
+				17,
+				19,
+				21,
+				22,
+				35,
+				37
+			],
+			"name" : "Header Files",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

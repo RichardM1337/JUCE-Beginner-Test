@@ -1,0 +1,2055 @@
+{
+	"abstract" : true,
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"_juce_add_interface_library",
+			"juce_add_module",
+			"juce_add_modules",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"JUCE/extras/Build/CMake/JUCEModuleSupport.cmake",
+			"JUCE/modules/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 33,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 686,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 505,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 98,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 659,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "juce_gui_basics::@fa2799be4f27ec528a31",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "juce_graphics::@fa2799be4f27ec528a31"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "juce_data_structures::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "juce_graphics::@fa2799be4f27ec528a31"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "juce_data_structures::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "JUCE/modules/juce_gui_basics/juce_gui_basics.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/accessibility/enums/juce_AccessibilityActions.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/accessibility/enums/juce_AccessibilityEvent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/accessibility/enums/juce_AccessibilityRole.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/accessibility/interfaces/juce_AccessibilityCellInterface.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/accessibility/interfaces/juce_AccessibilityTableInterface.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/accessibility/interfaces/juce_AccessibilityTextInterface.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/accessibility/interfaces/juce_AccessibilityValueInterface.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/accessibility/juce_AccessibilityHandler.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/accessibility/juce_AccessibilityHandler.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/accessibility/juce_AccessibilityState.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/application/juce_Application.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/application/juce_Application.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_ArrowButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_ArrowButton.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_Button.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_Button.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_DrawableButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_DrawableButton.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_HyperlinkButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_HyperlinkButton.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_ImageButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_ImageButton.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_ShapeButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_ShapeButton.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_TextButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_TextButton.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_ToggleButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_ToggleButton.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_ToolbarButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/buttons/juce_ToolbarButton.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/commands/juce_ApplicationCommandID.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/commands/juce_ApplicationCommandInfo.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/commands/juce_ApplicationCommandInfo.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/commands/juce_ApplicationCommandManager.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/commands/juce_ApplicationCommandManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/commands/juce_ApplicationCommandTarget.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/commands/juce_ApplicationCommandTarget.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/commands/juce_KeyPressMappingSet.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/commands/juce_KeyPressMappingSet.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/components/juce_CachedComponentImage.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/components/juce_Component.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/components/juce_Component.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/components/juce_ComponentListener.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/components/juce_ComponentListener.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/components/juce_ComponentTraverser.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/components/juce_FocusTraverser.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/components/juce_FocusTraverser.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/components/juce_ModalComponentManager.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/components/juce_ModalComponentManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/desktop/juce_Desktop.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/desktop/juce_Desktop.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/desktop/juce_Displays.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/desktop/juce_Displays.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_AccessibilityHelpers.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_AccessibilityHelpers.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_AlertWindowHelpers.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_ButtonAccessibilityHandler.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_ComponentHelpers.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_ComponentPeerHelpers.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_ComponentPeerHelpers.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_CustomMouseCursorInfo.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_FocusHelpers.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_FocusRestorer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_LookAndFeelHelpers.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_MouseInputSourceImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_MouseInputSourceList.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_PointerState.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_ScalingHelpers.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_ScopedContentSharerImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_ScopedContentSharerInterface.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_ScopedMessageBoxImpl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_ScopedMessageBoxInterface.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_StandardCachedComponentImage.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_ToolbarItemDragAndDropOverlayComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_TopLevelWindowManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_ViewportHelpers.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/detail/juce_WindowingHelpers.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_Drawable.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_Drawable.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawableComposite.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawableComposite.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawableImage.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawableImage.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawablePath.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawablePath.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawableRectangle.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawableRectangle.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawableShape.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawableShape.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawableText.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_DrawableText.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/drawables/juce_SVGParser.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_ContentSharer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_ContentSharer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_DirectoryContentsDisplayComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_DirectoryContentsDisplayComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_DirectoryContentsList.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_DirectoryContentsList.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileBrowserComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileBrowserComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileBrowserListener.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileChooser.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileChooser.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileChooserDialogBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileChooserDialogBox.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileListComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileListComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FilePreviewComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileSearchPathListComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileSearchPathListComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileTreeComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FileTreeComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FilenameComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_FilenameComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_ImagePreviewComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/filebrowser/juce_ImagePreviewComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/juce_gui_basics.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/juce_gui_basics.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_CaretComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_CaretComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_KeyListener.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_KeyListener.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_KeyPress.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_KeyPress.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_KeyboardFocusTraverser.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_KeyboardFocusTraverser.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_ModifierKeys.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_ModifierKeys.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_SystemClipboard.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_TextEditorKeyMapper.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/keyboard/juce_TextInputTarget.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_AnimatedPosition.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_AnimatedPositionBehaviours.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_BorderedComponentBoundsConstrainer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_BorderedComponentBoundsConstrainer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ComponentAnimator.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ComponentAnimator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ComponentBoundsConstrainer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ComponentBoundsConstrainer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ComponentBuilder.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ComponentBuilder.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ComponentMovementWatcher.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ComponentMovementWatcher.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ConcertinaPanel.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ConcertinaPanel.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_FlexBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_FlexBox.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_FlexItem.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_Grid.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_Grid.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_GridItem.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_GridItem.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_GroupComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_GroupComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_MultiDocumentPanel.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_MultiDocumentPanel.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ResizableBorderComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ResizableBorderComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ResizableCornerComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ResizableCornerComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ResizableEdgeComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ResizableEdgeComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ScrollBar.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_ScrollBar.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_SidePanel.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_SidePanel.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_StretchableLayoutManager.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_StretchableLayoutManager.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_StretchableLayoutResizerBar.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_StretchableLayoutResizerBar.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_StretchableObjectResizer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_StretchableObjectResizer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_TabbedButtonBar.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_TabbedButtonBar.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_TabbedComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_TabbedComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_Viewport.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/layout/juce_Viewport.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/lookandfeel/juce_LookAndFeel.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/lookandfeel/juce_LookAndFeel.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/lookandfeel/juce_LookAndFeel_V1.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/lookandfeel/juce_LookAndFeel_V1.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/lookandfeel/juce_LookAndFeel_V2.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/lookandfeel/juce_LookAndFeel_V2.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/lookandfeel/juce_LookAndFeel_V3.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/lookandfeel/juce_LookAndFeel_V3.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/lookandfeel/juce_LookAndFeel_V4.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/lookandfeel/juce_LookAndFeel_V4.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/menus/juce_BurgerMenuComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/menus/juce_BurgerMenuComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/menus/juce_MenuBarComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/menus/juce_MenuBarComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/menus/juce_MenuBarModel.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/menus/juce_MenuBarModel.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/menus/juce_PopupMenu.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/menus/juce_PopupMenu.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/misc/juce_BubbleComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/misc/juce_BubbleComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/misc/juce_DropShadower.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/misc/juce_DropShadower.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/misc/juce_FocusOutline.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/misc/juce_FocusOutline.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_ComponentDragger.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_ComponentDragger.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_DragAndDropContainer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_DragAndDropContainer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_DragAndDropTarget.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_FileDragAndDropTarget.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_LassoComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_MouseCursor.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_MouseCursor.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_MouseEvent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_MouseEvent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_MouseInactivityDetector.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_MouseInactivityDetector.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_MouseInputSource.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_MouseInputSource.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_MouseListener.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_MouseListener.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_SelectedItemSet.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_TextDragAndDropTarget.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/mouse/juce_TooltipClient.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_Accessibility.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_AccessibilityElement_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_AccessibilityElement_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_AccessibilitySharedCode_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_AccessibilityTextHelpers.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_AccessibilityTextHelpers_test.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_Accessibility_android.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_Accessibility_ios.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_Accessibility_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_Accessibility_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIAExpandCollapseProvider_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIAGridItemProvider_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIAGridProvider_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIAHelpers_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIAInvokeProvider_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIAProviderBase_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIAProviders_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIARangeValueProvider_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIASelectionProvider_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIATextProvider_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIAToggleProvider_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIATransformProvider_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIAValueProvider_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_UIAWindowProvider_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/accessibility/juce_WindowsUIAWrapper_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/java/app/com/rmsl/juce/ComponentPeerView.java",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/java/app/com/rmsl/juce/JuceContentProviderCursor.java",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/java/app/com/rmsl/juce/JuceContentProviderFileObserver.java",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/javaopt/app/com/rmsl/juce/JuceActivity.java",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/javaopt/app/com/rmsl/juce/JuceSharingContentProvider.java",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/javaopt/app/com/rmsl/juce/Receiver.java",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_CGMetalLayerRenderer_mac.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_ContentSharer_android.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_ContentSharer_ios.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_Direct2DHwndContext_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_Direct2DHwndContext_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_DragAndDrop_linux.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_DragAndDrop_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_FileChooser_android.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_FileChooser_ios.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_FileChooser_linux.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_FileChooser_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_FileChooser_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_MainMenu_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_MouseCursor_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_MultiTouchMapper.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_NSViewComponentPeer_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_NativeMessageBox_android.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_NativeMessageBox_ios.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_NativeMessageBox_linux.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_NativeMessageBox_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_NativeMessageBox_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_NativeModalWrapperComponent_ios.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_PerScreenDisplayLinks_mac.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_ScopedDPIAwarenessDisabler.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_ScopedDPIAwarenessDisabler.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_ScopedThreadDPIAwarenessSetter_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_ScopedWindowAssociation_linux.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_UIViewComponentPeer_ios.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_VBlank_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_WindowUtils_android.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_WindowUtils_ios.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_WindowUtils_linux.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_WindowUtils_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_WindowUtils_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_Windowing_android.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_Windowing_ios.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_Windowing_linux.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_Windowing_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_Windowing_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_WindowsHooks_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_WindowsHooks_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_XSymbols_linux.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_XSymbols_linux.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_XWindowSystem_linux.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/native/juce_XWindowSystem_linux.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_MarkerList.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_MarkerList.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativeCoordinate.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativeCoordinate.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativeCoordinatePositioner.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativeCoordinatePositioner.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativeParallelogram.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativeParallelogram.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativePoint.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativePoint.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativePointPath.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativePointPath.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativeRectangle.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/positioning/juce_RelativeRectangle.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_BooleanPropertyComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_BooleanPropertyComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_ButtonPropertyComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_ButtonPropertyComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_ChoicePropertyComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_ChoicePropertyComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_MultiChoicePropertyComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_MultiChoicePropertyComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_PropertyComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_PropertyComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_PropertyPanel.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_PropertyPanel.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_SliderPropertyComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_SliderPropertyComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_TextPropertyComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/properties/juce_TextPropertyComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ComboBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ComboBox.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ImageComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ImageComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_Label.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_Label.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ListBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ListBox.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ProgressBar.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ProgressBar.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_Slider.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_Slider.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_TableHeaderComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_TableHeaderComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_TableListBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_TableListBox.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_TextEditor.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_TextEditor.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_TextEditorModel.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_Toolbar.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_Toolbar.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ToolbarItemComponent.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ToolbarItemComponent.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ToolbarItemFactory.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ToolbarItemPalette.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_ToolbarItemPalette.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_TreeView.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/widgets/juce_TreeView.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_AlertWindow.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_AlertWindow.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_CallOutBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_CallOutBox.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_ComponentPeer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_ComponentPeer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_DialogWindow.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_DialogWindow.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_DocumentWindow.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_DocumentWindow.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_MessageBoxOptions.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_MessageBoxOptions.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_NativeMessageBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_NativeMessageBox.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_NativeScaleFactorNotifier.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_NativeScaleFactorNotifier.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_ResizableWindow.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_ResizableWindow.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_ScopedMessageBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_ScopedMessageBox.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_ThreadWithProgressWindow.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_ThreadWithProgressWindow.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_TooltipWindow.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_TooltipWindow.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_TopLevelWindow.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_TopLevelWindow.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_VBlankAttachment.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_VBlankAttachment.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_gui_basics/windows/juce_WindowUtils.h",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"name" : "juce_gui_basics",
+	"paths" : 
+	{
+		"build" : "JUCE/modules",
+		"source" : "JUCE/modules"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0,
+				8,
+				11,
+				13,
+				15,
+				17,
+				19,
+				21,
+				23,
+				25,
+				27,
+				29,
+				32,
+				34,
+				36,
+				38,
+				41,
+				43,
+				46,
+				48,
+				50,
+				52,
+				54,
+				59,
+				78,
+				80,
+				82,
+				84,
+				86,
+				88,
+				90,
+				92,
+				93,
+				95,
+				97,
+				99,
+				102,
+				104,
+				106,
+				109,
+				111,
+				113,
+				115,
+				118,
+				119,
+				121,
+				123,
+				125,
+				127,
+				134,
+				136,
+				138,
+				140,
+				142,
+				144,
+				146,
+				149,
+				151,
+				153,
+				155,
+				157,
+				159,
+				161,
+				163,
+				165,
+				167,
+				169,
+				171,
+				173,
+				175,
+				177,
+				179,
+				181,
+				183,
+				185,
+				187,
+				189,
+				191,
+				193,
+				195,
+				197,
+				199,
+				201,
+				203,
+				205,
+				210,
+				212,
+				214,
+				216,
+				218,
+				223,
+				224,
+				226,
+				228,
+				229,
+				230,
+				231,
+				232,
+				255,
+				256,
+				257,
+				259,
+				260,
+				261,
+				262,
+				263,
+				264,
+				265,
+				266,
+				267,
+				269,
+				270,
+				271,
+				272,
+				273,
+				274,
+				277,
+				281,
+				282,
+				283,
+				284,
+				285,
+				286,
+				287,
+				288,
+				289,
+				290,
+				291,
+				292,
+				293,
+				295,
+				297,
+				299,
+				301,
+				303,
+				305,
+				307,
+				309,
+				311,
+				313,
+				315,
+				317,
+				319,
+				321,
+				323,
+				325,
+				327,
+				329,
+				331,
+				333,
+				335,
+				337,
+				339,
+				341,
+				343,
+				345,
+				347,
+				348,
+				350,
+				353,
+				355,
+				357,
+				359,
+				361,
+				363,
+				365,
+				367,
+				369,
+				371,
+				373,
+				375,
+				377,
+				379,
+				381,
+				383
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				9,
+				10,
+				12,
+				14,
+				16,
+				18,
+				20,
+				22,
+				24,
+				26,
+				28,
+				30,
+				31,
+				33,
+				35,
+				37,
+				39,
+				40,
+				42,
+				44,
+				45,
+				47,
+				49,
+				51,
+				53,
+				55,
+				56,
+				57,
+				58,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				79,
+				81,
+				83,
+				85,
+				87,
+				89,
+				91,
+				94,
+				96,
+				98,
+				100,
+				101,
+				103,
+				105,
+				107,
+				108,
+				110,
+				112,
+				114,
+				116,
+				117,
+				120,
+				122,
+				124,
+				126,
+				128,
+				129,
+				130,
+				131,
+				132,
+				133,
+				135,
+				137,
+				139,
+				141,
+				143,
+				145,
+				147,
+				148,
+				150,
+				152,
+				154,
+				156,
+				158,
+				160,
+				162,
+				164,
+				166,
+				168,
+				170,
+				172,
+				174,
+				176,
+				178,
+				180,
+				182,
+				184,
+				186,
+				188,
+				190,
+				192,
+				194,
+				196,
+				198,
+				200,
+				202,
+				204,
+				206,
+				207,
+				208,
+				209,
+				211,
+				213,
+				215,
+				217,
+				219,
+				220,
+				221,
+				222,
+				225,
+				227,
+				233,
+				234,
+				235,
+				236,
+				237,
+				238,
+				239,
+				240,
+				241,
+				242,
+				243,
+				244,
+				245,
+				246,
+				247,
+				254,
+				258,
+				268,
+				275,
+				276,
+				278,
+				279,
+				280,
+				294,
+				296,
+				298,
+				300,
+				302,
+				304,
+				306,
+				308,
+				310,
+				312,
+				314,
+				316,
+				318,
+				320,
+				322,
+				324,
+				326,
+				328,
+				330,
+				332,
+				334,
+				336,
+				338,
+				340,
+				342,
+				344,
+				346,
+				349,
+				351,
+				352,
+				354,
+				356,
+				358,
+				360,
+				362,
+				364,
+				366,
+				368,
+				370,
+				372,
+				374,
+				376,
+				378,
+				380,
+				382,
+				384,
+				385
+			],
+			"name" : "Header Files",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				248,
+				249,
+				250,
+				251,
+				252,
+				253
+			],
+			"name" : "",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

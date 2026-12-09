@@ -1,0 +1,4 @@
+cmake -B build -S . -G Ninja
+^ ninja optional for linux users
+cmake --build build
+^ can use --parallel here

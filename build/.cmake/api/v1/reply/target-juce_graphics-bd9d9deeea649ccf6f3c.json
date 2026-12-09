@@ -1,0 +1,3211 @@
+{
+	"abstract" : true,
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"_juce_add_interface_library",
+			"juce_add_module",
+			"juce_add_modules",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"JUCE/extras/Build/CMake/JUCEModuleSupport.cmake",
+			"JUCE/modules/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 33,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 686,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 505,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 98,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 644,
+				"parent" : 2
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 659,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "juce_graphics::@fa2799be4f27ec528a31",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "pkgconfig_juce_graphics_LINUX_DEPS::@fa2799be4f27ec528a31"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "juce_events::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "pkgconfig_juce_graphics_LINUX_DEPS::@fa2799be4f27ec528a31"
+		},
+		{
+			"backtrace" : 6,
+			"id" : "juce_events::@fa2799be4f27ec528a31"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "JUCE/modules/juce_graphics/juce_graphics.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/juce_graphics_Harfbuzz.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/juce_graphics_Sheenbidi.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/colour/juce_Colour.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/colour/juce_Colour.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/colour/juce_ColourGradient.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/colour/juce_ColourGradient.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/colour/juce_Colours.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/colour/juce_Colours.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/colour/juce_FillType.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/colour/juce_FillType.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/colour/juce_PixelFormats.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/contexts/juce_GraphicsContext.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/contexts/juce_GraphicsContext.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/contexts/juce_LowLevelGraphicsContext.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/contexts/juce_LowLevelGraphicsSoftwareRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/contexts/juce_LowLevelGraphicsSoftwareRenderer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/detail/juce_JustifiedText.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/detail/juce_JustifiedText.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/detail/juce_Ranges.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/detail/juce_Ranges.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/detail/juce_ShapedText.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/detail/juce_ShapedText.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/detail/juce_SimpleShapedText.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/detail/juce_SimpleShapedText.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/detail/juce_Unicode.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/effects/juce_DropShadowEffect.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/effects/juce_DropShadowEffect.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/effects/juce_GlowEffect.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/effects/juce_GlowEffect.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/effects/juce_ImageEffectFilter.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/COPYING",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Color/CBDT/CBDT.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Color/COLR/COLR.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Color/COLR/colrv1-closure.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Color/CPAL/CPAL.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Color/sbix/sbix.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Color/svg/svg.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/Common/Coverage.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/Common/CoverageFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/Common/CoverageFormat2.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/Common/RangeRecord.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GDEF/GDEF.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/Anchor.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/AnchorFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/AnchorFormat2.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/AnchorFormat3.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/AnchorMatrix.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/ChainContextPos.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/Common.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/ContextPos.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/CursivePos.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/CursivePosFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/ExtensionPos.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/GPOS.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/LigatureArray.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/MarkArray.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/MarkBasePos.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/MarkBasePosFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/MarkLigPos.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/MarkLigPosFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/MarkMarkPos.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/MarkMarkPosFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/MarkRecord.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/PairPos.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/PairPosFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/PairPosFormat2.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/PairSet.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/PairValueRecord.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/PosLookup.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/PosLookupSubTable.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/SinglePos.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/SinglePosFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/SinglePosFormat2.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GPOS/ValueFormat.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/AlternateSet.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/AlternateSubst.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/AlternateSubstFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/ChainContextSubst.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/Common.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/ContextSubst.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/ExtensionSubst.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/GSUB.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/Ligature.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/LigatureSet.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/LigatureSubst.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/LigatureSubstFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/MultipleSubst.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/MultipleSubstFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/ReverseChainSingleSubst.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/ReverseChainSingleSubstFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/Sequence.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/SingleSubst.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/SingleSubstFormat1.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/SingleSubstFormat2.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/SubstLookup.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/GSUB/SubstLookupSubTable.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Layout/types.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Var/VARC/VARC.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Var/VARC/VARC.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/Var/VARC/coord-setter.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/glyf/CompositeGlyph.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/glyf/Glyph.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/glyf/GlyphHeader.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/glyf/SimpleGlyph.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/glyf/SubsetGlyph.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/glyf/composite-iter.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/glyf/glyf-helpers.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/glyf/glyf.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/glyf/loca.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/glyf/path-builder.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/OT/name/name.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/failing-alloc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/harfbuzz-subset.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/harfbuzz.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout-ankr-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout-bsln-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout-common.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout-feat-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout-just-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout-kerx-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout-morx-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout-opbd-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout-trak-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-layout.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-ltag-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-map.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat-map.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-aat.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-algs.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-array.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-atomic.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-bimap.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-bit-page.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-bit-set-invertible.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-bit-set.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-blob.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-blob.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-blob.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-buffer-deserialize-json.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-buffer-deserialize-text-glyphs.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-buffer-deserialize-text-unicode.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-buffer-serialize.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-buffer-verify.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-buffer.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-buffer.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-buffer.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-cache.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-cff-interp-common.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-cff-interp-cs-common.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-cff-interp-dict-common.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-cff1-interp-cs.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-cff2-interp-cs.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-common.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-common.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-config.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-coretext-font.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-coretext-shape.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-coretext.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-cplusplus.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-debug.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-deprecated.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-directwrite.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-directwrite.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-dispatch.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-draw.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-draw.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-draw.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-face-builder.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-face.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-face.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-face.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-fallback-shape.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-font.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-font.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-font.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ft-colr.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ft.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ft.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-gdi.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-gdi.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-geometry.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-glib.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-glib.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-gobject-structs.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-gobject-structs.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-gobject.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-graphite2.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-graphite2.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-icu.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-icu.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-iter.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-kern.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-limits.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-machinery.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-map.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-map.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-map.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-meta.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ms-feature-ranges.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-multimap.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-mutex.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-null.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-number-parser.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-number.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-number.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-object.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-open-file.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-open-type.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-cff-common.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-cff1-std-str.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-cff1-table.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-cff1-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-cff2-table.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-cff2-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-cmap-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-color.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-color.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-deprecated.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-face-table-list.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-face.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-face.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-font.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-font.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-gasp-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-glyf-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-hdmx-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-head-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-hhea-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-hmtx-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-kern-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-layout-base-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-layout-common.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-layout-gdef-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-layout-gpos-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-layout-gsub-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-layout-gsubgpos.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-layout-jstf-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-layout.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-layout.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-layout.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-map.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-map.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-math-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-math.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-math.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-maxp-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-meta-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-meta.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-meta.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-metrics.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-metrics.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-metrics.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-name-language-static.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-name-language.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-name-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-name.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-name.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-os2-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-os2-unicode-ranges.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-post-macroman.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-post-table-v2subset.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-post-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shape-fallback.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shape-fallback.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shape-normalize.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shape-normalize.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shape.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shape.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shape.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-arabic-fallback.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-arabic-joining-list.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-arabic-pua.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-arabic-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-arabic-win1256.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-arabic.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-arabic.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-default.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-hangul.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-hebrew.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-indic-machine.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-indic-table.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-indic.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-indic.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-khmer-machine.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-khmer.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-myanmar-machine.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-myanmar.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-syllabic.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-syllabic.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-thai.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-use-machine.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-use-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-use.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-vowel-constraints.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper-vowel-constraints.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-shaper.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-stat-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-tag-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-tag.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-var-avar-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-var-common.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-var-cvar-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-var-fvar-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-var-gvar-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-var-hvar-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-var-mvar-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-var-varc-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-var.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-var.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot-vorg-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ot.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-outline.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-outline.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-paint-extents.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-paint-extents.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-paint.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-paint.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-paint.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-pool.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-priority-queue.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-repacker.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-sanitize.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-serialize.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-set-digest.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-set.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-set.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-set.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-shape-plan.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-shape-plan.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-shape-plan.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-shape.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-shape.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-shaper-impl.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-shaper-list.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-shaper.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-shaper.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-static.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-string-array.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-style.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-style.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-accelerator.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-cff-common.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-cff-common.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-cff1.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-cff2.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-input.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-input.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-instancer-iup.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-instancer-iup.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-instancer-solver.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-instancer-solver.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-plan-member-list.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-plan.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-plan.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-repacker.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset-repacker.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-subset.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ucd-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-ucd.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-unicode-emoji-table.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-unicode.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-unicode.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-unicode.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-uniscribe.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-uniscribe.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-utf.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-vector.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-version.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-wasm-api-blob.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-wasm-api-buffer.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-wasm-api-common.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-wasm-api-face.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-wasm-api-font.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-wasm-api-list.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-wasm-api-shape.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-wasm-api.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-wasm-api.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-wasm-api.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb-wasm-shape.cc",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/harfbuzz/hb.hh",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_AttributedString.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_AttributedString.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_Font.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_Font.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_FontFeatures.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_FontFeatures.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_FontOptions.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_FontOptions.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_FunctionPointerDestructor.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_GlyphArrangement.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_GlyphArrangement.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_GlyphArrangementOptions.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_GlyphArrangementOptions.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_TextLayout.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_TextLayout.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_Typeface.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_Typeface.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_TypefaceFileCache.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/fonts/juce_TypefaceTestData.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_AffineTransform.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_AffineTransform.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_BorderSize.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_EdgeTable.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_EdgeTable.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_Line.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_Parallelogram.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_Parallelogram_test.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_Path.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_Path.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_PathIterator.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_PathIterator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_PathStrokeType.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_PathStrokeType.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_Point.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_Rectangle.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_RectangleList.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/geometry/juce_Rectangle_test.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/README",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/cderror.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/cdjpeg.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/changes to libjpeg for JUCE.txt",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jaricom.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcapimin.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcapistd.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcarith.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jccoefct.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jccolor.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcdctmgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jchuff.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcinit.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcmainct.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcmarker.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcmaster.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcomapi.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jconfig.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcparam.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcprepct.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jcsample.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jctrans.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdapimin.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdapistd.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdarith.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdatadst.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdatasrc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdcoefct.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdcolor.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdct.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jddctmgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdhuff.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdinput.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdmainct.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdmarker.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdmaster.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdmerge.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdpostct.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdsample.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jdtrans.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jerror.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jerror.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jfdctflt.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jfdctfst.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jfdctint.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jidctflt.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jidctfst.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jidctint.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jinclude.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jmemmgr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jmemnobs.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jmemsys.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jmorecfg.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jpegint.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jpeglib.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jquant1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jquant2.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jutils.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/jpglib/jversion.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/juce_GIFLoader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/juce_JPEGLoader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/juce_PNGLoader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/LICENSE",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/libpng_readme.txt",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/png.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/png.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngconf.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngdebug.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngerror.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngget.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pnginfo.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngmem.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngpread.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngpriv.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngread.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngrio.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngrtran.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngrutil.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngset.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngstruct.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngtrans.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngwio.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngwrite.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngwtran.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/image_formats/pnglib/pngwutil.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/images/juce_Image.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/images/juce_Image.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/images/juce_ImageCache.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/images/juce_ImageCache.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/images/juce_ImageConvolutionKernel.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/images/juce_ImageConvolutionKernel.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/images/juce_ImageFileFormat.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/images/juce_ImageFileFormat.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/images/juce_ImagePixelDataNativeExtensions.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/images/juce_ScaledImage.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/juce_graphics.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/juce_graphics.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_CoreGraphicsContext_mac.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_CoreGraphicsContext_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_CoreGraphicsHelpers_mac.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Direct2DGraphicsContextImpl_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Direct2DGraphicsContextImpl_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Direct2DGraphicsContext_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Direct2DGraphicsContext_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Direct2DImageContext_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Direct2DImageContext_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Direct2DImage_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Direct2DImage_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Direct2DMetrics_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Direct2DMetrics_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Direct2DPixelDataPage_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_DirectWriteTypeface_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_DirectX_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_DirectX_windows.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_EventTracing.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Fonts_android.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Fonts_freetype.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Fonts_linux.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_Fonts_mac.mm",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_GraphicsContext_android.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_IconHelpers_android.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_IconHelpers_linux.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_IconHelpers_mac.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_IconHelpers_windows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/native/juce_RenderingHelpers.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/placement/juce_Justification.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/placement/juce_RectanglePlacement.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/placement/juce_RectanglePlacement.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/juce_Unicode.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/juce_UnicodeBidi.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/juce_UnicodeGenerated.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/juce_UnicodeLine.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/juce_UnicodeScript.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/juce_UnicodeUtils.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBAlgorithm.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBBase.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBBidiType.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBCodepoint.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBCodepointSequence.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBConfig.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBGeneralCategory.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBLine.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBMirrorLocator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBParagraph.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBRun.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBScript.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SBScriptLocator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Headers/SheenBidi.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/JUCE_CHANGES.txt",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/LICENSE",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/BidiChain.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/BidiChain.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/BidiTypeLookup.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/BidiTypeLookup.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/BracketQueue.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/BracketQueue.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/BracketType.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/GeneralCategoryLookup.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/GeneralCategoryLookup.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/IsolatingRun.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/IsolatingRun.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/LevelRun.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/LevelRun.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/PairingLookup.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/PairingLookup.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/RunExtrema.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/RunKind.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/RunQueue.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/RunQueue.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBAlgorithm.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBAlgorithm.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBAssert.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBBase.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBBase.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBCodepointSequence.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBCodepointSequence.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBLine.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBLine.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBLog.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBLog.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBMirrorLocator.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBMirrorLocator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBParagraph.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBParagraph.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBScriptLocator.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SBScriptLocator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/ScriptLookup.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/ScriptLookup.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/ScriptStack.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/ScriptStack.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/SheenBidi.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/StatusStack.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "JUCE/modules/juce_graphics/unicode/sheenbidi/Source/StatusStack.h",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"name" : "juce_graphics",
+	"paths" : 
+	{
+		"build" : "JUCE/modules",
+		"source" : "JUCE/modules"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				5,
+				7,
+				9,
+				12,
+				15,
+				17,
+				19,
+				21,
+				23,
+				26,
+				28,
+				98,
+				112,
+				113,
+				114,
+				124,
+				128,
+				138,
+				144,
+				145,
+				146,
+				155,
+				158,
+				159,
+				164,
+				167,
+				170,
+				171,
+				174,
+				175,
+				179,
+				181,
+				184,
+				186,
+				189,
+				191,
+				197,
+				206,
+				213,
+				215,
+				218,
+				222,
+				224,
+				240,
+				243,
+				246,
+				250,
+				252,
+				258,
+				265,
+				267,
+				269,
+				277,
+				279,
+				280,
+				281,
+				283,
+				284,
+				287,
+				289,
+				290,
+				292,
+				295,
+				296,
+				301,
+				310,
+				314,
+				316,
+				318,
+				327,
+				330,
+				333,
+				337,
+				339,
+				341,
+				344,
+				346,
+				347,
+				348,
+				350,
+				352,
+				355,
+				357,
+				359,
+				363,
+				365,
+				368,
+				380,
+				383,
+				386,
+				388,
+				390,
+				392,
+				395,
+				397,
+				399,
+				401,
+				404,
+				405,
+				408,
+				412,
+				413,
+				415,
+				417,
+				422,
+				427,
+				428,
+				429,
+				430,
+				431,
+				432,
+				433,
+				434,
+				435,
+				436,
+				437,
+				438,
+				439,
+				441,
+				442,
+				443,
+				444,
+				445,
+				446,
+				447,
+				448,
+				449,
+				450,
+				451,
+				453,
+				454,
+				455,
+				456,
+				457,
+				458,
+				459,
+				460,
+				461,
+				462,
+				463,
+				465,
+				466,
+				467,
+				468,
+				469,
+				470,
+				472,
+				473,
+				478,
+				479,
+				480,
+				482,
+				483,
+				484,
+				487,
+				491,
+				492,
+				494,
+				495,
+				497,
+				498,
+				499,
+				500,
+				501,
+				503,
+				504,
+				505,
+				506,
+				507,
+				508,
+				510,
+				512,
+				514,
+				519,
+				521,
+				523,
+				525,
+				527,
+				529,
+				531,
+				534,
+				535,
+				538,
+				539,
+				540,
+				541,
+				542,
+				543,
+				544,
+				545,
+				546,
+				549,
+				551,
+				552,
+				553,
+				554,
+				555,
+				556,
+				573,
+				575,
+				577,
+				580,
+				582,
+				584,
+				586,
+				590,
+				592,
+				595,
+				597,
+				599,
+				601,
+				603,
+				605,
+				607,
+				609,
+				611,
+				613,
+				614
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				4,
+				6,
+				8,
+				10,
+				11,
+				13,
+				14,
+				16,
+				18,
+				20,
+				22,
+				24,
+				25,
+				27,
+				29,
+				30,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107,
+				108,
+				109,
+				110,
+				111,
+				115,
+				116,
+				117,
+				118,
+				119,
+				120,
+				121,
+				122,
+				123,
+				125,
+				126,
+				127,
+				129,
+				130,
+				131,
+				132,
+				133,
+				134,
+				135,
+				136,
+				137,
+				139,
+				140,
+				141,
+				142,
+				143,
+				147,
+				148,
+				149,
+				150,
+				151,
+				152,
+				153,
+				154,
+				156,
+				157,
+				160,
+				161,
+				162,
+				163,
+				165,
+				166,
+				168,
+				169,
+				172,
+				173,
+				176,
+				177,
+				178,
+				180,
+				182,
+				183,
+				185,
+				187,
+				188,
+				190,
+				192,
+				193,
+				194,
+				195,
+				196,
+				198,
+				199,
+				200,
+				201,
+				202,
+				203,
+				204,
+				205,
+				207,
+				208,
+				209,
+				210,
+				211,
+				212,
+				214,
+				216,
+				217,
+				219,
+				220,
+				221,
+				223,
+				225,
+				226,
+				227,
+				228,
+				229,
+				230,
+				231,
+				232,
+				233,
+				234,
+				235,
+				236,
+				237,
+				238,
+				239,
+				241,
+				242,
+				244,
+				245,
+				247,
+				248,
+				249,
+				251,
+				253,
+				254,
+				255,
+				256,
+				257,
+				259,
+				260,
+				261,
+				262,
+				263,
+				264,
+				266,
+				268,
+				270,
+				271,
+				272,
+				273,
+				274,
+				275,
+				276,
+				278,
+				282,
+				285,
+				286,
+				288,
+				291,
+				293,
+				294,
+				297,
+				298,
+				299,
+				300,
+				302,
+				303,
+				304,
+				305,
+				306,
+				307,
+				308,
+				309,
+				311,
+				312,
+				313,
+				315,
+				317,
+				319,
+				320,
+				321,
+				322,
+				323,
+				324,
+				325,
+				326,
+				328,
+				329,
+				331,
+				332,
+				334,
+				335,
+				336,
+				338,
+				340,
+				342,
+				343,
+				345,
+				349,
+				351,
+				353,
+				354,
+				356,
+				358,
+				360,
+				361,
+				362,
+				364,
+				366,
+				367,
+				369,
+				370,
+				371,
+				372,
+				373,
+				374,
+				375,
+				376,
+				377,
+				378,
+				379,
+				381,
+				382,
+				384,
+				385,
+				387,
+				389,
+				391,
+				393,
+				394,
+				396,
+				398,
+				400,
+				402,
+				403,
+				406,
+				407,
+				409,
+				410,
+				411,
+				414,
+				416,
+				418,
+				419,
+				420,
+				421,
+				424,
+				425,
+				440,
+				452,
+				464,
+				471,
+				474,
+				475,
+				476,
+				477,
+				481,
+				488,
+				489,
+				490,
+				493,
+				496,
+				502,
+				509,
+				511,
+				513,
+				515,
+				516,
+				517,
+				518,
+				520,
+				522,
+				524,
+				526,
+				528,
+				530,
+				532,
+				533,
+				536,
+				537,
+				547,
+				548,
+				550,
+				557,
+				558,
+				559,
+				560,
+				561,
+				562,
+				563,
+				564,
+				565,
+				566,
+				567,
+				568,
+				569,
+				570,
+				574,
+				576,
+				578,
+				579,
+				581,
+				583,
+				585,
+				587,
+				588,
+				589,
+				591,
+				593,
+				594,
+				596,
+				598,
+				600,
+				602,
+				604,
+				606,
+				608,
+				610,
+				612,
+				615
+			],
+			"name" : "Header Files",
+			"sourceIndexes" : []
+		},
+		{
+			"interfaceSourceIndexes" : 
+			[
+				31,
+				423,
+				426,
+				485,
+				486,
+				571,
+				572
+			],
+			"name" : "",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

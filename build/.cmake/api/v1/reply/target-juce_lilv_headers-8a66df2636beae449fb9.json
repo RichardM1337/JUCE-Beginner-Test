@@ -1,0 +1,83 @@
+{
+	"abstract" : true,
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"juce_add_module",
+			"juce_add_modules"
+		],
+		"files" : 
+		[
+			"JUCE/extras/Build/CMake/JUCEModuleSupport.cmake",
+			"JUCE/modules/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 33,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 686,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 543,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "juce_lilv_headers::@fa2799be4f27ec528a31",
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules/juce_audio_processors/format_types/LV2_SDK"
+		},
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules/juce_audio_processors/format_types/LV2_SDK/lv2"
+		},
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules/juce_audio_processors/format_types/LV2_SDK/serd"
+		},
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules/juce_audio_processors/format_types/LV2_SDK/sord"
+		},
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules/juce_audio_processors/format_types/LV2_SDK/sord/src"
+		},
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules/juce_audio_processors/format_types/LV2_SDK/sratom"
+		},
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules/juce_audio_processors/format_types/LV2_SDK/lilv"
+		},
+		{
+			"path" : "/home/richard/Git/JUCE-Beginner-Test/JUCE/modules/juce_audio_processors/format_types/LV2_SDK/lilv/src"
+		}
+	],
+	"name" : "juce_lilv_headers",
+	"paths" : 
+	{
+		"build" : "JUCE/modules",
+		"source" : "JUCE/modules"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}
