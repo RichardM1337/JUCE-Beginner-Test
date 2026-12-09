@@ -7,3 +7,5 @@ For the project, I used artificial intelligence for the following procedures:
     - for example, deducing how to preserve speed when changing pitch from a beginner perspective
     - implementing signalsmith
 - github workflow for mac workaround
+- certain quirks with JUCE:
+    - I consulted AI after I raelized that the fileManager in JUCE does not accept MP3 built in

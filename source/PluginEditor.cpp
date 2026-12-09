@@ -32,7 +32,7 @@ PluginEditor::PluginEditor (PluginProcessor& p)
     sampleLabel.setText (processorRef.getSampleName(), juce::dontSendNotification);
     sampleLabel.setJustificationType (juce::Justification::centred); // center element
     loadButton.onClick = [this]() { // docs make use of a "lambda function" aka a function that uses variables from the surrouding scope (in this case, this)
-        juce::FileChooser* chooser = new juce::FileChooser ("LOAD WAV", juce::File {}, "*", false);
+        juce::FileChooser* chooser = new juce::FileChooser ("LOAD WAV", juce::File {}, "*.wav;*.mp3", false); // dialogBoxTitle, empty file to fill, filepatternsallowed, useOSdialog box
         chooser->launchAsync (juce::FileBrowserComponent::openMode | juce::FileBrowserComponent::canSelectFiles, [this, chooser] (const juce::FileChooser& fileChooser) { // this makes use of another lambda function to bring in the processor and the chooser to get the file
             juce::File file = fileChooser.getResult();
             if (file.existsAsFile())

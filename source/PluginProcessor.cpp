@@ -181,22 +181,13 @@ void PluginProcessor::processBlock (juce::AudioBuffer<float>& buffer,
             }
             for (int channel = 0; channel < buffer.getNumChannels(); channel++)
             {
-                if (channel >= sampleBuffer.getNumChannels())
-                    channel = 0;
-                float audioSample = sampleBuffer.getSample (channel, position);
-                buffer.addSample (channel, sampleIndex, audioSample * voices[voiceIndex].velocity);
+                int srcChannel = channel % sampleBuffer.getNumChannels(); // differentiates between 0 and 1 for left and right, or if the wav is mono just does 0
+                float audioSample = sampleBuffer.getSample (srcChannel, position); // get amplitude at sample position
+                buffer.addSample (channel, sampleIndex, audioSample * voices[voiceIndex].velocity); // includes midi velocity, adds it to buffer (also now plays multi)
             }
             voices[voiceIndex].position += voices[voiceIndex].increment;
         }
     }
-    // In case we have more outputs than inputs, this code clears any output
-    // channels that didn't contain input data, (because these aren't
-    // guaranteed to be empty - they may contain garbage).
-    // This is here to avoid people getting screaming feedback
-    // when they first compile a plugin, but obviously you don't need to keep
-    // this code if your algorithm always overwrites all the output channels.
-    for (auto i = totalNumInputChannels; i < totalNumOutputChannels; ++i)
-        buffer.clear (i, 0, buffer.getNumSamples());
 
     // This is the place where you'd normally do the guts of your plugin's
     // audio processing...
@@ -254,14 +245,21 @@ bool PluginProcessor::loadSample (const juce::File& file)
     if (reader == nullptr)
         return false;
     int numberOfChannels = static_cast<int> (reader->numChannels); // needs to be static cast because parsed as unsigned, but breaks audiobuffer
-    int numberOfSamples = reader->lengthInSamples;
-    juce::AudioBuffer<float> newBuffer (numberOfChannels, numberOfSamples);
-    reader->read (&newBuffer, 0, numberOfSamples, 0, true, true); // AudioBuffer<float>, buffer int startSampleInDestBuffer, int numSamples, int64 readerStartSample (aka long long), bool useReaderLeftChan, bool useReaderRightChan
+    int numberOfSamples = reader->lengthInSamples; // sample rate
+    juce::AudioBuffer<float> newBuffer (numberOfChannels, numberOfSamples); // creates nw (temporary buffer) in heap
+    reader->read (&newBuffer, 0, numberOfSamples, 0, true, true); // AudioBuffer<float>, buffer int startSampleInDestBuffer, int numSamples, int64 readerStartSample (aka long long), bool useReaderLeftChan, bool useReaderRightChan. Fills buffer with audio
+    double sampleRate = reader->sampleRate;
     delete reader;
-    juce::ScopedLock lock (sampleLock);
-    sampleName = file.getFileName();
-
-    return true;
+    juce::ScopedLock lock (sampleLock); // pauses the "sampler" AKA the plugin processor so that there is no conflicts
+    for (unsigned int i = 0; i < voices.size(); i++)
+    {
+        voices[i].active = false; // clears activity from previous sample
+        voices[i].position = 0.0; // stops previous sample playing from carrying over
+    }
+    sampleBuffer = std::move (newBuffer); // uploads sample buffer to plugin processor for use
+    sourceSampleRate = sampleRate; // uploads sample rate
+    sampleName = file.getFileName(); // gets file name
+    return true; // immediately unpauses sample lock
 };
 
 juce::String PluginProcessor::getSampleName()

@@ -133,7 +133,7 @@ target_compile_definitions(SharedCode
     # lets the app known if we're Debug or Release
     CMAKE_BUILD_TYPE="${CMAKE_BUILD_TYPE}"
     VERSION="${CURRENT_VERSION}"
-
+    JUCE_USE_MP3AUDIOFORMAT=1 # juce doesn't usually have MP3 on by default
     # JucePlugin_Name is for some reason doesn't use the nicer PRODUCT_NAME
     PRODUCT_NAME_WITHOUT_VERSION="Pamplejuce"
 )
