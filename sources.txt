@@ -1,0 +1,4 @@
+https://juce.com/tutorials/tutorial_audio_thumbnail/ -- for waveform and file uploading
+https://www.youtube.com/watch?v=vWAJo30fizQ -- for waveform
+https://github.com/juce-framework/JUCE/blob/master/modules/juce_audio_utils/gui/juce_AudioVisualiserComponent.h -- waveform
+https://juce.com/tutorials/tutorial_playing_sound_files/ -- playing sound files
