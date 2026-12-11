@@ -2,6 +2,7 @@
 
 #include "BinaryData.h"
 #include "PluginProcessor.h"
+#include "juce_audio_processors/juce_audio_processors.h"
 #include "melatonin_inspector/melatonin_inspector.h"
 #include <juce_audio_utils/juce_audio_utils.h> // for midi keyboard
 //==============================================================================
@@ -31,6 +32,8 @@ private:
     juce::AudioThumbnailCache thumbnailCache; // must be listed first, keeps low res thumbnails
     juce::AudioThumbnail thumbnail;
     juce::MidiKeyboardComponent keyboardComponent { processorRef.keyboardState, juce::MidiKeyboardComponent::horizontalKeyboard }; // juce comes built in with a keyboard component
-    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (PluginEditor)
+    juce::Slider reverbSlider;
+    juce::AudioProcessorValueTreeState::SliderAttachment reverbSliderAttachment; // JUCE comes built in with attaching the APVTS directly to certain sliders;
     juce::FileChooser* chooser = nullptr;
+    JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (PluginEditor)
 };

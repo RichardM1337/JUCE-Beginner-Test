@@ -12,9 +12,13 @@ class PluginProcessor : public juce::AudioProcessor
 {
 public:
     PluginProcessor();
+
     ~PluginProcessor() override;
+
     bool loadSample (const juce::File& file);
+
     void prepareToPlay (double sampleRate, int samplesPerBlock) override;
+
     void releaseResources() override;
 
     bool isBusesLayoutSupported (const BusesLayout& layouts) const override;
@@ -22,6 +26,7 @@ public:
     void processBlock (juce::AudioBuffer<float>&, juce::MidiBuffer&) override;
 
     juce::AudioProcessorEditor* createEditor() override;
+
     bool hasEditor() const override;
 
     const juce::String getName() const override;
@@ -39,7 +44,8 @@ public:
 
     void getStateInformation (juce::MemoryBlock& destData) override;
     void setStateInformation (const void* data, int sizeInBytes) override;
-    juce::MidiKeyboardState keyboardState;
+    juce::MidiKeyboardState keyboardState; // in public so can be accessible by editor
+    juce::AudioProcessorValueTreeState& getAPVTS();
 
 private:
     class Voice
@@ -55,5 +61,11 @@ private:
     juce::String sampleName = "No sample loaded";
     std::vector<Voice> voices;
     juce::CriticalSection sampleLock;
+    juce::AudioProcessorValueTreeState state;
+    static juce::AudioProcessorValueTreeState::ParameterLayout createParameters(); // needs to be self-contained and passed to rest of processor object
+
+    // reverb
+    juce::Reverb reverb;
+    juce::Reverb::Parameters reverbParams;
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (PluginProcessor)
 };

@@ -15,7 +15,8 @@ PluginProcessor::PluginProcessor()
     #endif
               .withOutput ("Output", juce::AudioChannelSet::stereo(), true)
 #endif
-      )
+              ),
+      state (*this, nullptr, "Parameters", createParameters())
 {
     voices.resize (32);
 }
@@ -97,6 +98,8 @@ void PluginProcessor::prepareToPlay (double sampleRate, int samplesPerBlock)
     juce::ignoreUnused (sampleRate, samplesPerBlock); // sampleRate = samples per second, 44100
     // samplesPerBlock = samples in one 'procesing block', 512
     voices.resize (32); // 32 notes are allowed
+    reverb.setSampleRate (sampleRate); // in JUCE, reverb must know the sample rate to properly reverberate
+    reverb.reset();
 }
 
 void PluginProcessor::releaseResources()
@@ -189,17 +192,19 @@ void PluginProcessor::processBlock (juce::AudioBuffer<float>& buffer,
         }
     }
 
-    // This is the place where you'd normally do the guts of your plugin's
-    // audio processing...
-    // Make sure to reset the state if your inner loop is processing
-    // the samples and the outer loop is handling the channels.
-    // Alternatively, you can process the samples with the channels
-    // interleaved by keeping the same state.
-    for (int channel = 0; channel < totalNumInputChannels; ++channel)
-    {
-        auto* channelData = buffer.getWritePointer (channel);
-        juce::ignoreUnused (channelData);
-        // ..do something to the data...
+    // Reverb
+    float currentReverb = state.getRawParameterValue ("reverb")->load() / 100; // getRawParameterValue returns datatype atomic<float> {wrapper in advanced CPP} which has helper function to get float
+    reverbParams.wetLevel = currentReverb;
+    reverbParams.dryLevel = 1 - currentReverb; // in int
+    reverb.setParameters (reverbParams);
+    if (buffer.getNumChannels() >= 2)
+    { // stereo
+        reverb.processStereo (buffer.getWritePointer (0), buffer.getWritePointer (1), buffer.getNumSamples()); // reminder that sampleBuffer refers to whole sample, and buffer refers to what is being worked on curently
+        // buffer.getWritePointer gets a pointer to that specific channel
+    }
+    else if (buffer.getNumChannels() == 1)
+    { // mono
+        reverb.processMono (buffer.getWritePointer (0), buffer.getNumSamples());
     }
 }
 
@@ -265,4 +270,21 @@ bool PluginProcessor::loadSample (const juce::File& file)
 juce::String PluginProcessor::getSampleName()
 {
     return sampleName;
+}
+
+juce::AudioProcessorValueTreeState::ParameterLayout PluginProcessor::createParameters()
+{
+    juce::AudioProcessorValueTreeState::ParameterLayout layout;
+    layout.add (std::make_unique<juce::AudioParameterInt> ( // no copying and automatic out of scope reallocation. JUCE does not allow raw pointers to parse through this
+        juce::ParameterID { "reverb", 1 },
+        "Reverb",
+        0,
+        100,
+        0));
+    return layout;
+}
+
+juce::AudioProcessorValueTreeState& PluginProcessor::getAPVTS()
+{
+    return this->state;
 }

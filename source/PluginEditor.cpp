@@ -5,7 +5,7 @@
 #include "juce_gui_extra/juce_gui_extra.h"
 
 PluginEditor::PluginEditor (PluginProcessor& p)
-    : AudioProcessorEditor (&p), processorRef (p), thumbnailCache (5), thumbnail (512, formatManager, thumbnailCache)
+    : AudioProcessorEditor (&p), processorRef (p), thumbnailCache (5), thumbnail (512, formatManager, thumbnailCache), reverbSliderAttachment (processorRef.getAPVTS(), "reverb", reverbSlider)
 {
     // processorRef is a permanent reference to the processor that is built into JUCE
     formatManager.registerBasicFormats();
@@ -35,7 +35,7 @@ PluginEditor::PluginEditor (PluginProcessor& p)
         loadButton.setEnabled (false);
         delete chooser; // deletes previous chooser if still in memory
         chooser = new juce::FileChooser ("LOAD WAV", juce::File {}, "*.wav;*.mp3", false, false, this); // dialogBoxTitle, empty file to fill, filepatternsallowed, useOSdialogBox bool, treatFilePackagesAsDirectories, pass ref from parent
-        chooser->launchAsync (juce::FileBrowserComponent::openMode | juce::FileBrowserComponent::canSelectFiles, [this] (const juce::FileChooser& fileChooser) {
+        chooser->launchAsync (juce::FileBrowserComponent::openMode | juce::FileBrowserComponent::canSelectFiles, [this] (const juce::FileChooser&) {
             juce::File file = chooser->getResult();
             if (file.existsAsFile())
             {
@@ -51,12 +51,16 @@ PluginEditor::PluginEditor (PluginProcessor& p)
 
     thumbnail.addChangeListener (this);
 
-    setSize (1000, 1000); // must be at the end so taht all components are loaded before PluginEditor::resized is called
+    reverbSlider.setSliderStyle (juce::Slider::SliderStyle::Rotary);
+    reverbSlider.setTextBoxStyle (juce::Slider::TextBoxBelow, true, 50, 25);
+    addAndMakeVisible (reverbSlider);
+    setSize (500, 400); // must be at the end so that all components are loaded before PluginEditor::resized is called
 }
 PluginEditor::~PluginEditor()
 {
     delete chooser; // deletes the file chooser at plugin close
     chooser = nullptr; // resets the pointer so it doesn't point to anything
+    /* I am aware that uniqueptr would allow me to not have to deallocate the pointer and destroy memory here, but I'm using this to demonstrate learning */
     thumbnail.removeChangeListener (this); // removes listener
     inspector.reset(); // resets GUI inspector
 }
@@ -66,11 +70,8 @@ void PluginEditor::paint (juce::Graphics& g)
     // (Our component is opaque, so we must completely fill the background with a solid colour)
     g.fillAll (getLookAndFeel().findColour (juce::ResizableWindow::backgroundColourId));
 
-    auto area = getLocalBounds();
     g.setColour (juce::Colours::white);
     g.setFont (16.0f);
-    auto helloWorld = juce::String ("Hello from ") + PRODUCT_NAME_WITHOUT_VERSION + " v" VERSION + " running in " + CMAKE_BUILD_TYPE;
-    g.drawText (helloWorld, area.removeFromTop (150), juce::Justification::centred, false);
     juce::Rectangle<int> thumbnailBounds (10, 100, getWidth() - 20, getHeight() - 120);
     if (thumbnail.getNumChannels() == 0) // if no file
         paintIfNoFileLoaded (g, thumbnailBounds);
@@ -103,10 +104,12 @@ void PluginEditor::changeListenerCallback (juce::ChangeBroadcaster* source) // t
 void PluginEditor::resized()
 {
     // layout the positions of your child components here
-    auto area = getLocalBounds();
+    auto area = getLocalBounds().reduced (20); // outer margin of 20
     area.removeFromBottom (50);
-    loadButton.setBounds (100, 70, 200, 40);
-    sampleLabel.setBounds (50, 120, 300, 30);
-    inspectButton.setBounds (area.withSizeKeepingCentre (100, 50)); // relative to top left of window
-    keyboardComponent.setBounds (area.removeFromBottom (80)); // away from bottom
+    loadButton.setBounds (area.removeFromTop (40).removeFromLeft (150));
+    sampleLabel.setBounds (area.removeFromTop (40).withTrimmedTop (10));
+    reverbSlider.setBounds (area.withTrimmedTop (10).withSizeKeepingCentre (150, 150));
+    inspectButton.setBounds (area.withSizeKeepingCentre (100, 50).withTrimmedLeft (10)); // relative to top left of window
+    keyboardComponent.setBounds (area.removeFromBottom (80).withTrimmedBottom (10)); // away from bottom
+    // all positioning commands can be chained together in dot notation
 }
