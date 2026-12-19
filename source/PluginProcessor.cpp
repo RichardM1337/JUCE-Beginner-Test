@@ -1,5 +1,5 @@
-#include "PluginEditor.h"
 #include "PluginProcessor.h"
+#include "PluginEditor.h"
 #include "juce_audio_basics/juce_audio_basics.h"
 #include "juce_audio_formats/juce_audio_formats.h"
 #include "juce_audio_processors/juce_audio_processors.h"
@@ -19,10 +19,14 @@ PluginProcessor::PluginProcessor()
       state (*this, nullptr, "Parameters", createParameters())
 {
     voices.resize (32);
+    reverb.setSampleRate (44100.0); // setting a default samplerate so the plugin doesn't crash
+    reverb.reset();
 }
 
 PluginProcessor::~PluginProcessor()
 {
+    if (getActiveEditor())
+        delete getActiveEditor(); // deletes the editor when the plugin is closed
 }
 
 //==============================================================================
@@ -133,6 +137,8 @@ bool PluginProcessor::isBusesLayoutSupported (const BusesLayout& layouts) const
 void PluginProcessor::processBlock (juce::AudioBuffer<float>& buffer,
     juce::MidiBuffer& midiMessages) // an audiobuffer is a container of samples made of floats. a midi buffer is the same thing but for midi evnets
 {
+    std::atomic<float>* monoParam = state.getRawParameterValue ("mono"); // JUCE makes use of "atomic" (multithread safe variables)
+    bool isMono = monoParam->load() > 0.5f; // JUCE makes use of "atomic" (multithread safe variables)
     juce::ScopedNoDenormals noDenormals;
     auto totalNumInputChannels = getTotalNumInputChannels();
     auto totalNumOutputChannels = getTotalNumOutputChannels();
@@ -149,24 +155,43 @@ void PluginProcessor::processBlock (juce::AudioBuffer<float>& buffer,
             std::size_t voiceIndex = voices.size(); // to silence zed errors -- size_t is a C++ data type used for sizes of objects, in this case vectors
             int note = message.getNoteNumber(); // get note number, can also return name and hz
             float velocity = message.getFloatVelocity(); // between 0.0 & 1.0
-            for (std::size_t i = 0; i < (voices.size()); i++)
+            if (isMono)
             {
-                if (voices[i].active == false)
+                for (std::size_t i = 0; i < (voices.size()); i++)
                 {
-                    voiceIndex = i;
-                    break; // find the specific voice that isn't playing
+                    voices[i].active = false;
+                    voices[i].position = 0.0;
                 }
-            };
+                if (!voices.empty())
+                {
+                    voiceIndex = 0;
+                }
+            }
+            else
+            {
+                for (std::size_t i = 0; i < (voices.size()); i++)
+                {
+                    bool isVoiceActive = voices[i].active;
+                    if (voices[i].active == false)
+                    {
+                        voiceIndex = i;
+                        break; // find the specific voice that isn't playing
+                    }
+                };
+            }
             if (voiceIndex < voices.size())
             { // if a voice is playing
-                double semitones = note - 60;
-                double pitchRatio = std::pow (2.0, semitones / 12.0); // this is the formula for equal changes in pitch where n is the number of semitones, since hz are logarithmic
-                double sampleRateRatio = sourceSampleRate / getSampleRate(); // checks if ratio of sample rate is equal AKA finds playback speed
-                double playbackSpeed = sampleRateRatio * pitchRatio; // the speed at which the sample is PROCESSED * the pitch to determine the speed of the sample
-                voices[voiceIndex].position = 0.0;
-                voices[voiceIndex].increment = playbackSpeed;
-                voices[voiceIndex].velocity = velocity;
-                voices[voiceIndex].active = true;
+                double currentSampleRate = getSampleRate();
+                if (currentSampleRate <= 0.0)
+                    currentSampleRate = 44100.0;
+                double semitones = note - 60; // half steps from middle C
+                double pitchRatio = std::pow (2.0, semitones / 12.0); // this is the formula for equal changes in pitch where n is the number of semitones, since hz are logarithmic. 1 Octave up = 2^(12/12) = twice as fast etc.
+                double sampleRateRatio = sourceSampleRate / currentSampleRate; // compensation for different sample rates. (sourceSampleRate is the sample rate of the audio file, currentSampleRate is the sample rate of the DAW)
+                double playbackSpeed = sampleRateRatio * pitchRatio; // the speed at which the sample is PROCESSED * the pitch to determine the speed of the sample. Scales pitch changes from sample of audio
+                voices[voiceIndex].position = 0.0; // rewinding
+                voices[voiceIndex].velocity = velocity; // in DAWs you can detect the 'hardness' of a key press, called velocity
+                voices[voiceIndex].active = true; // turns on voice
+                voices[voiceIndex].increment = playbackSpeed; // increment = how fast it should play
             }
         }
     }
@@ -177,8 +202,8 @@ void PluginProcessor::processBlock (juce::AudioBuffer<float>& buffer,
         for (int sampleIndex = 0; sampleIndex < buffer.getNumSamples(); sampleIndex++)
         { // iterates through audio clip
             int position = static_cast<int> (voices[voiceIndex].position); // position of sample
-            if (position >= sampleBuffer.getNumSamples())
-            { // if sample is over
+            if (position < 0 || position >= sampleBuffer.getNumSamples())
+            { // if sample is over or never played
                 voices[voiceIndex].active = false;
                 break;
             }
@@ -195,7 +220,7 @@ void PluginProcessor::processBlock (juce::AudioBuffer<float>& buffer,
     // Reverb
     float currentReverb = state.getRawParameterValue ("reverb")->load() / 100; // getRawParameterValue returns datatype atomic<float> {wrapper in advanced CPP} which has helper function to get float
     reverbParams.wetLevel = currentReverb;
-    reverbParams.dryLevel = 1 - currentReverb; // in int
+    reverbParams.dryLevel = 1.0f - currentReverb; // in float
     reverb.setParameters (reverbParams);
     if (buffer.getNumChannels() >= 2)
     { // stereo
@@ -281,6 +306,10 @@ juce::AudioProcessorValueTreeState::ParameterLayout PluginProcessor::createParam
         0,
         100,
         0));
+    layout.add (std::make_unique<juce::AudioParameterBool> (
+        juce::ParameterID { "mono", 1 },
+        "Mono",
+        false));
     return layout;
 }
 

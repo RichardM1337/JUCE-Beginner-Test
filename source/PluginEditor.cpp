@@ -5,7 +5,7 @@
 #include "juce_gui_extra/juce_gui_extra.h"
 
 PluginEditor::PluginEditor (PluginProcessor& p)
-    : AudioProcessorEditor (&p), processorRef (p), thumbnailCache (5), thumbnail (512, formatManager, thumbnailCache), reverbSliderAttachment (processorRef.getAPVTS(), "reverb", reverbSlider)
+    : AudioProcessorEditor (&p), processorRef (p), thumbnailCache (5), thumbnail (512, formatManager, thumbnailCache), reverbSliderAttachment (processorRef.getAPVTS(), "reverb", reverbSlider), monoButtonAttachment (processorRef.getAPVTS(), "mono", monoButton)
 {
     // processorRef is a permanent reference to the processor that is built into JUCE
     formatManager.registerBasicFormats();
@@ -22,8 +22,6 @@ PluginEditor::PluginEditor (PluginProcessor& p)
         inspector->setVisible (true);
     };
 
-    // Make sure that before the constructor has finished, you've set the
-    // editor's size to whatever you need it to be.
     addAndMakeVisible (loadButton);
     addAndMakeVisible (sampleLabel);
     addAndMakeVisible (keyboardComponent); // all of these passed by reference as children
@@ -33,8 +31,11 @@ PluginEditor::PluginEditor (PluginProcessor& p)
     sampleLabel.setJustificationType (juce::Justification::centred); // center element
     loadButton.onClick = [this]() { // docs make use of a "lambda function" aka a function that uses variables from the surrouding scope (in this case, this)
         loadButton.setEnabled (false);
-        delete chooser; // deletes previous chooser if still in memory
-        chooser = new juce::FileChooser ("LOAD WAV", juce::File {}, "*.wav;*.mp3", false, false, this); // dialogBoxTitle, empty file to fill, filepatternsallowed, useOSdialogBox bool, treatFilePackagesAsDirectories, pass ref from parent
+        chooser = std::make_unique<juce::FileChooser> (
+            "LOAD WAV",
+            juce::File {},
+            "*.wav;*.mp3",
+            true); // dialogBoxTitle, empty file to fill, filepatternsallowed, useOSdialogBox bool, treatFilePackagesAsDirectories, pass ref from parent
         chooser->launchAsync (juce::FileBrowserComponent::openMode | juce::FileBrowserComponent::canSelectFiles, [this] (const juce::FileChooser&) {
             juce::File file = chooser->getResult();
             if (file.existsAsFile())
@@ -44,22 +45,22 @@ PluginEditor::PluginEditor (PluginProcessor& p)
                 thumbnail.setSource (new juce::FileInputSource (file)); // since plugineditor contains everything visual, the thumbnail is generated when the file is submitted on the UI side
             }
             loadButton.setEnabled (true);
+            chooser.reset(); // deletes the file chooser at plugin close
         });
     };
 
     //waveform thumbnail
 
     thumbnail.addChangeListener (this);
-
-    reverbSlider.setSliderStyle (juce::Slider::SliderStyle::Rotary);
-    reverbSlider.setTextBoxStyle (juce::Slider::TextBoxBelow, true, 50, 25);
+    reverbSlider.setSliderStyle (juce::Slider::SliderStyle::LinearHorizontal);
+    reverbSlider.setTextBoxStyle (juce::Slider::TextBoxLeft, false, 45, 25);
     addAndMakeVisible (reverbSlider);
+    addAndMakeVisible (monoButton);
     setSize (500, 400); // must be at the end so that all components are loaded before PluginEditor::resized is called
 }
 PluginEditor::~PluginEditor()
 {
-    delete chooser; // deletes the file chooser at plugin close
-    chooser = nullptr; // resets the pointer so it doesn't point to anything
+    chooser.reset(); // deletes the file chooser at plugin close
     /* I am aware that uniqueptr would allow me to not have to deallocate the pointer and destroy memory here, but I'm using this to demonstrate learning */
     thumbnail.removeChangeListener (this); // removes listener
     inspector.reset(); // resets GUI inspector
@@ -72,7 +73,7 @@ void PluginEditor::paint (juce::Graphics& g)
 
     g.setColour (juce::Colours::white);
     g.setFont (16.0f);
-    juce::Rectangle<int> thumbnailBounds (10, 100, getWidth() - 20, getHeight() - 120);
+    juce::Rectangle<int> thumbnailBounds (10, 100, getWidth() - 20, getHeight() - 210); // spans width of plugin but makes room for the keyboard and the "top row"
     if (thumbnail.getNumChannels() == 0) // if no file
         paintIfNoFileLoaded (g, thumbnailBounds);
     else
@@ -103,13 +104,15 @@ void PluginEditor::changeListenerCallback (juce::ChangeBroadcaster* source) // t
 
 void PluginEditor::resized()
 {
-    // layout the positions of your child components here
-    auto area = getLocalBounds().reduced (20); // outer margin of 20
-    area.removeFromBottom (50);
-    loadButton.setBounds (area.removeFromTop (40).removeFromLeft (150));
-    sampleLabel.setBounds (area.removeFromTop (40).withTrimmedTop (10));
-    reverbSlider.setBounds (area.withTrimmedTop (10).withSizeKeepingCentre (150, 150));
-    inspectButton.setBounds (area.withSizeKeepingCentre (100, 50).withTrimmedLeft (10)); // relative to top left of window
-    keyboardComponent.setBounds (area.removeFromBottom (80).withTrimmedBottom (10)); // away from bottom
+    auto area = getLocalBounds().reduced (20);
+    auto topRow = area.removeFromTop (40);
+    loadButton.setBounds (topRow.removeFromLeft (130));
+    topRow.removeFromLeft (15);
+    reverbSlider.setBounds (topRow.removeFromLeft (180));
+    inspectButton.setBounds (topRow.removeFromRight (90));
+    topRow.removeFromRight (10);
+    monoButton.setBounds (topRow.removeFromRight (80));
+    sampleLabel.setBounds (area.removeFromTop (35).withTrimmedTop (5));
+    keyboardComponent.setBounds (area.removeFromBottom (80));
     // all positioning commands can be chained together in dot notation
 }

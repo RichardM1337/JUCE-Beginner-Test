@@ -1,6 +1,5 @@
 #pragma once
 
-#include "BinaryData.h"
 #include "PluginProcessor.h"
 #include "juce_audio_processors/juce_audio_processors.h"
 #include "melatonin_inspector/melatonin_inspector.h"
@@ -34,6 +33,11 @@ private:
     juce::MidiKeyboardComponent keyboardComponent { processorRef.keyboardState, juce::MidiKeyboardComponent::horizontalKeyboard }; // juce comes built in with a keyboard component
     juce::Slider reverbSlider;
     juce::AudioProcessorValueTreeState::SliderAttachment reverbSliderAttachment; // JUCE comes built in with attaching the APVTS directly to certain sliders;
-    juce::FileChooser* chooser = nullptr;
+    juce::ToggleButton monoButton { "Mono" };
+    juce::AudioProcessorValueTreeState::ButtonAttachment monoButtonAttachment;
+    // maintain speed stretcher is unused -- extremely complicated math to return to later
+    // juce::ToggleButton stretchButton { "Maintain Speed" };
+    // juce::AudioProcessorValueTreeState::ButtonAttachment stretchButtonAttachment;
+    std::unique_ptr<juce::FileChooser> chooser; // This has to be a unique_ptr because the file chooser needs to safely clean itself up if multiple copies of the plugin open simultaneously
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (PluginEditor)
 };

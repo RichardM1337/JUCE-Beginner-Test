@@ -1,9 +1,0 @@
-# AI Disclosure
-For the project, I used artificial intelligence for the following procedures:
-- explanation of specific functions
-- mathematical explanations of audio engineering, including the formula of pitch range (2^(r/12))
-- troubleshooting and brainstorming SignalSmith
-- certain quirks with JUCE:
-    - I consulted AI after I realized that the fileManager in JUCE does not accept MP3 built in
-    - I consulted AI in creating a Github workflow to build an AAX file, because I could not build it myself without a Mac device.
-    - working with Arch in Wayland has made certain GUI elements act unusually

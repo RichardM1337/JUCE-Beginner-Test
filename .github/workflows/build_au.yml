@@ -2,9 +2,9 @@ name: Build macOS Plugins (AU / VST3 / CLAP)
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [main, master]
   pull_request:
-    branches: [ main, master ]
+    branches: [main, master]
 
 jobs:
   build-macos:
@@ -14,19 +14,21 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          submodules: recursive # git submodules
+          submodules: recursive
 
       - name: Configure CMake (Xcode)
         run: >
           cmake -B build -G Xcode
+          -DCMAKE_OSX_ARCHITECTURES="arm64;x86_64"
+          -DCMAKE_OSX_DEPLOYMENT_TARGET="10.15"
 
       - name: Build Release Targets
-        run: cmake --build build --parallel
+        run: cmake --build build --config Release --parallel
 
       - name: Package Builds
         run: |
           mkdir -p artifacts
-          find build/*_artefacts/Release -maxdepth 2 \( -name "*.component" -o -name "*.vst3" -o -name "*.clap" \) -exec cp -R {} artifacts/ \;
+          find build -path "*_artefacts/Release/*" -maxdepth 4 \( -name "*.component" -o -name "*.vst3" -o -name "*.clap" \) -exec cp -R {} artifacts/ \;
 
       - name: Upload macOS Plugins
         uses: actions/upload-artifact@v4

@@ -4,10 +4,6 @@
 #include "juce_core/juce_core.h"
 #include <juce_audio_processors/juce_audio_processors.h>
 
-#if (MSVC)
-    #include "ipps.h"
-#endif
-
 class PluginProcessor : public juce::AudioProcessor
 {
 public:

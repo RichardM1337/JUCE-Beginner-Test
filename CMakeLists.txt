@@ -5,7 +5,7 @@ list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
 include (PamplejuceVersion)
 
 # Modern concise way to add dependencies to your project
-include (CPM) # see Signalsmith inclusion at the end of this txt
+include (CPM)
 
 # Configures universal binaries and decides which version of macOS to support
 include(PamplejuceMacOS)
@@ -70,7 +70,7 @@ juce_add_plugin("${PROJECT_NAME}"
     BUNDLE_ID "${BUNDLE_ID}"
 
     # On MacOS, plugin is copied to /Users/yourname/Library/Audio/Plug-Ins/
-    COPY_PLUGIN_AFTER_BUILD TRUE
+    COPY_PLUGIN_AFTER_BUILD FALSE
 
     # Change me!
     # A four-character plugin id
@@ -90,6 +90,8 @@ juce_add_plugin("${PROJECT_NAME}"
     PRODUCT_NAME "${PRODUCT_NAME}"
     IS_SYNTH TRUE # Since it spits out audio it counts as a synthesizer
     NEEDS_MIDI_INPUT TRUE # expecting midi input to be able to play
+    NEEDS_MIDI_OUTPUT FALSE # not sending midi output
+    IS_MIDI_EFFECT FALSE # not a midi effect
     )
 
 # This lets us use our code in both the JUCE targets and our Test target
@@ -111,9 +113,6 @@ include(SharedCodeDefaults)
 # set(SourceFiles Source/PluginEditor.h Source/PluginProcessor.h Source/PluginEditor.cpp Source/PluginProcessor.cpp)
 file(GLOB_RECURSE SourceFiles CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/source/*.cpp" "${CMAKE_CURRENT_SOURCE_DIR}/source/*.h")
 target_sources(SharedCode INTERFACE ${SourceFiles})
-
-# Adds a BinaryData target for embedding assets into the binary
-include(Assets)
 
 # MacOS only: Cleans up folder and target organization on Xcode.
 include(XcodePrettify)
@@ -162,30 +161,5 @@ target_link_libraries("${PROJECT_NAME}" PRIVATE SharedCode)
 # IPP support, comment out to disable
 include(PamplejuceIPP)
 
-# Everything related to the tests target
-include(Tests)
-
-# A separate target for Benchmarks (keeps the Tests target fast)
-include(Benchmarks)
-
 # Output some config for CI (like our PRODUCT_NAME)
 include(GitHubENV)
-
-
-CPMAddPackage(  # required signalsmith dependency
-  NAME signalsmith-linear
-  GITHUB_REPOSITORY Signalsmith-Audio/linear
-  GIT_TAG main
-  DOWNLOAD_ONLY YES
-)
-CPMAddPackage( # actual stretch algorithm
-  NAME signalsmith-stretch
-  GITHUB_REPOSITORY Signalsmith-Audio/signalsmith-stretch
-  GIT_TAG main
-  DOWNLOAD_ONLY YES
-)
-
-target_include_directories(SharedCode INTERFACE
-    "${signalsmith-stretch_SOURCE_DIR}"
-    "${signalsmith-linear_SOURCE_DIR}"
-)
