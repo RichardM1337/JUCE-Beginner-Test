@@ -144,7 +144,6 @@ target_compile_definitions(SharedCode
 # This allows the JUCE plugin targets and the Tests target to link against it
 target_link_libraries(SharedCode
     INTERFACE
-    Assets
     melatonin_inspector
     juce_audio_utils
     juce_audio_processors
