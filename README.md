@@ -32,7 +32,7 @@ For the project, I used artificial intelligence for the following procedures:
 - Explanations of topics not yet explained in class but that were necessary in building a program (Lambda functions, unique pointers, the auto class).
 - Troubleshooting certain quirks with JUCE:
   1. I consulted AI after I realized that the fileManager in JUCE does not accept MP3 built in, and I had to modify it for that change.
-  2. I consulted AI in creating a Github workflow to build an AAX file in Github Actions, since that filetype is proprietary and I am not working on a Mac.
+  2. I consulted AI in creating a Github workflow to build an AU file in Github Actions, since that filetype is proprietary (requires Xcode) and I am not working on a Mac.
   3. I consulted AI with troubleshooting GUI elements
 
 ## Sources
@@ -42,3 +42,9 @@ Throughout the project, I consulted various videos and documentation in order to
 [This YouTube tutorial](https://www.youtube.com/watch?v=vWAJo30fizQ) assisted me in the waveform process, and [this YouTube tutorial](https://www.youtube.com/watch?v=JieJUxFcAXk) provided explanation on the slider class. Overall, I consulted [The Audio Programmer](https://www.youtube.com/@TheAudioProgrammer) heavily on this project.
 
 When testing, I used [this website](https://freewavesamples.com/alesis-fusion-nylon-string-guitar-c4) for free audio samples to play.
+
+## YouTube Demonstrations
+
+[Intro to Project and Demonstration](https://youtu.be/1lddEwUxDbE).
+
+The Explanation of Code video is too long for YouTube processing, but I can send it in another way if necessary.
